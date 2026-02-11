@@ -1,0 +1,2001 @@
+Status,Age Group,Education,Industry,Location,AI Risk,Years of Experience,Monthly Salary (INR),Date Recorded,Experience_Missing
+Employed,25-34,High School,Technology,Urban,Unknown,0,40700,01-01-2023,1
+Employed,18-24,Diploma,Finance,Rural,Moderate,0,17500,01-02-2023,1
+Employed,25-34,High School,Retail,Delhi,Low,16,77600,01-03-2023,0
+Unemployed,18-24,Master's,Retail,Urban,Low,30,100200,01-04-2023,0
+Unknown,45-54,Diploma,Finance,Hyderabad,Low,9,19500,01-05-2023,0
+Unemployed,25-34,Ph.D,Technology,Bangalore,High,0,54500,01-06-2023,1
+Employed,35-44,Master's,Unknown,Mumbai,Moderate,20,136500,01-07-2023,0
+Unemployed,35-44,Master's,Unknown,Rural,Low,28,25300,01-08-2023,0
+Employed,35-44,Ph.D,Retail,Unknown,Medium,0,103600,01-09-2023,0
+Unemployed,55+,Ph.D,Technology,Unknown,Unknown,3,126500,01-10-2023,0
+Unemployed,45-54,Master's,Unknown,Bangalore,High,0,73400,01-11-2023,1
+Unemployed,45-54,High School,Technology,Delhi,High,0,27000,01-12-2023,1
+Unemployed,35-44,High School,Retail,Delhi,Unknown,0,77200,13-01-2023,1
+Employed,18-24,Ph.D,Technology,Rural,Low,0,121700,14-01-2023,1
+Unknown,45-54,High School,Health,Urban,Low,0,132100,15-01-2023,1
+Unemployed,18-24,Bachelor's,Health,Bangalore,Moderate,18,28700,16-01-2023,0
+Employed,25-34,High School,Retail,Urban,Low,0,109300,17-01-2023,1
+Employed,18-24,Ph.D,Technology,Rural,Unknown,6,136000,18-01-2023,0
+Unemployed,25-34,Bachelor's,Finance,Rural,Low,0,62400,19-01-2023,1
+Employed,18-24,Bachelor's,Retail,Delhi,Moderate,0,101100,20-01-2023,0
+Unemployed,35-44,High School,Unknown,Hyderabad,Low,0,108000,21-01-2023,1
+Unemployed,18-24,Bachelor's,Health,Delhi,Medium,5,128000,22-01-2023,0
+Unknown,35-44,Bachelor's,Health,Hyderabad,High,5,125000,23-01-2023,0
+Employed,18-24,Master's,Retail,Delhi,Unknown,0,77200,24-01-2023,1
+Unemployed,25-34,Ph.D,Technology,Hyderabad,Moderate,24,107700,25-01-2023,0
+Unemployed,18-24,Master's,Health,Bangalore,Low,18,77200,26-01-2023,0
+Employed,18-24,Bachelor's,Technology,Rural,Medium,0,59000,27-01-2023,1
+Unemployed,18-24,Bachelor's,Health,Delhi,Medium,12,132200,28-01-2023,0
+Unemployed,35-44,Bachelor's,Education,Suburban,Unknown,22,80800,29-01-2023,0
+Employed,18-24,Master's,Health,Urban,Low,15,13300,30-01-2023,0
+Unemployed,18-24,Bachelor's,Health,Unknown,High,0,23500,31-01-2023,1
+Unemployed,25-34,High School,Technology,Hyderabad,High,0,13100,02-01-2023,1
+Employed,25-34,High School,Finance,Urban,High,2,134500,02-02-2023,0
+Unemployed,45-54,Ph.D,Unknown,Urban,Low,8,86800,02-03-2023,0
+Employed,18-24,Master's,Finance,Unknown,Medium,0,31200,02-04-2023,1
+Employed,55+,Bachelor's,Finance,Unknown,Low,0,106900,02-05-2023,1
+Unknown,18-24,Ph.D,Retail,Bangalore,High,0,93300,02-06-2023,1
+Employed,18-24,High School,Finance,Unknown,Low,0,73500,02-07-2023,1
+Unemployed,25-34,Diploma,Health,Unknown,High,9,21500,02-08-2023,0
+Unemployed,18-24,High School,Finance,Unknown,Medium,0,77200,02-09-2023,1
+Employed,45-54,High School,Health,Unknown,Low,3,77200,02-10-2023,0
+Employed,25-34,Bachelor's,Finance,Delhi,Low,25,7700,02-11-2023,0
+Unemployed,45-54,Master's,Technology,Hyderabad,Low,10,12900,02-12-2023,0
+Unknown,25-34,Ph.D,Retail,Bangalore,Moderate,1,31800,13-02-2023,0
+Employed,25-34,High School,Health,Hyderabad,Medium,11,97900,14-02-2023,0
+Unemployed,18-24,Ph.D,Finance,Rural,Moderate,4,14200,15-02-2023,0
+Unemployed,25-34,Ph.D,Retail,Suburban,High,17,106500,16-02-2023,0
+Unknown,25-34,Diploma,Education,Delhi,Low,0,39500,17-02-2023,1
+Unknown,55+,Master's,Retail,Unknown,High,30,126600,18-02-2023,0
+Unemployed,18-24,Ph.D,Retail,Delhi,High,7,15700,19-02-2023,0
+Employed,35-44,Bachelor's,Finance,Delhi,High,27,115700,20-02-2023,0
+Employed,18-24,High School,Retail,Mumbai,Low,0,18800,21-02-2023,1
+Employed,45-54,Bachelor's,Technology,Urban,Low,0,127400,22-02-2023,1
+Employed,18-24,Ph.D,Finance,Mumbai,High,26,21600,23-02-2023,0
+Unemployed,45-54,Master's,Health,Delhi,Moderate,6,42100,24-02-2023,0
+Employed,25-34,Master's,Education,Urban,Moderate,28,137400,25-02-2023,0
+Employed,25-34,High School,Health,Bangalore,Low,0,77200,26-02-2023,1
+Unemployed,18-24,High School,Retail,Suburban,Unknown,0,83000,27-02-2023,1
+Unemployed,18-24,Master's,Health,Delhi,Low,24,126300,28-02-2023,0
+Employed,25-34,Ph.D,Finance,Suburban,Unknown,0,77200,03-01-2023,1
+Unemployed,55+,Diploma,Retail,Suburban,Moderate,0,26300,03-02-2023,1
+Unemployed,25-34,Master's,Education,Mumbai,Low,24,78900,03-03-2023,0
+Unemployed,18-24,Diploma,Finance,Unknown,High,0,51000,03-04-2023,1
+Employed,18-24,Ph.D,Technology,Urban,Moderate,0,48900,03-05-2023,1
+Unknown,45-54,Diploma,Unknown,Urban,Moderate,0,113200,03-06-2023,1
+Unemployed,18-24,Master's,Technology,Rural,Moderate,18,77200,03-07-2023,0
+Unemployed,18-24,Ph.D,Unknown,Unknown,Moderate,0,77200,03-08-2023,1
+Unemployed,45-54,Bachelor's,Finance,Suburban,Moderate,17,57200,03-09-2023,0
+Employed,45-54,Diploma,Health,Urban,Unknown,0,84000,03-10-2023,1
+Employed,25-34,Bachelor's,Unknown,Rural,Low,0,63700,03-11-2023,1
+Unemployed,25-34,Ph.D,Retail,Bangalore,Low,0,90500,03-12-2023,1
+Employed,35-44,High School,Retail,Bangalore,Moderate,15,33400,13-03-2023,0
+Employed,25-34,Ph.D,Finance,Bangalore,Low,12,77200,14-03-2023,0
+Unemployed,45-54,Diploma,Finance,Rural,High,20,130700,15-03-2023,0
+Unemployed,18-24,High School,Retail,Delhi,Medium,0,90000,16-03-2023,1
+Unemployed,25-34,High School,Unknown,Urban,Unknown,27,142200,17-03-2023,0
+Unemployed,18-24,Master's,Finance,Suburban,Low,0,125800,18-03-2023,1
+Employed,25-34,Bachelor's,Technology,Urban,Medium,0,77200,19-03-2023,1
+Unemployed,35-44,High School,Education,Mumbai,Unknown,0,100200,20-03-2023,1
+Unemployed,18-24,Master's,Technology,Suburban,Low,0,140200,21-03-2023,1
+Employed,25-34,Bachelor's,Education,Delhi,Low,0,17900,22-03-2023,1
+Employed,25-34,Bachelor's,Health,Hyderabad,High,22,79100,23-03-2023,0
+Unemployed,18-24,Master's,Technology,Rural,Low,0,77200,24-03-2023,1
+Employed,18-24,High School,Health,Suburban,Medium,4,46100,25-03-2023,0
+Employed,25-34,Diploma,Finance,Mumbai,Unknown,26,120100,26-03-2023,0
+Unknown,55+,Bachelor's,Technology,Bangalore,Moderate,0,135100,27-03-2023,1
+Unemployed,55+,Bachelor's,Retail,Delhi,Low,0,56300,28-03-2023,1
+Unemployed,25-34,Ph.D,Retail,Suburban,High,0,105400,29-03-2023,1
+Unknown,55+,Bachelor's,Finance,Delhi,Unknown,12,148700,30-03-2023,0
+Employed,35-44,Bachelor's,Finance,Hyderabad,Low,26,88400,31-03-2023,0
+Employed,45-54,Diploma,Finance,Bangalore,High,16,124600,04-01-2023,0
+Employed,35-44,Bachelor's,Finance,Hyderabad,Medium,20,19000,04-02-2023,0
+Employed,35-44,Master's,Retail,Bangalore,High,21,66200,04-03-2023,0
+Employed,18-24,Ph.D,Education,Mumbai,High,0,81600,04-04-2023,1
+Unknown,25-34,High School,Health,Urban,Low,0,77200,04-05-2023,1
+Unemployed,25-34,Ph.D,Finance,Hyderabad,Low,26,77200,04-06-2023,0
+Employed,25-34,Diploma,Health,Hyderabad,Medium,0,77200,04-07-2023,1
+Employed,25-34,Ph.D,Unknown,Urban,High,2,8900,04-08-2023,0
+Unemployed,25-34,Diploma,Retail,Hyderabad,High,0,124300,04-09-2023,1
+Employed,45-54,Ph.D,Health,Unknown,Low,12,141400,04-10-2023,0
+Employed,18-24,Ph.D,Technology,Bangalore,Unknown,0,50600,04-11-2023,1
+Employed,45-54,Bachelor's,Technology,Delhi,Medium,25,76500,04-12-2023,0
+Unemployed,25-34,High School,Retail,Mumbai,Moderate,0,77200,13-04-2023,1
+Employed,18-24,Diploma,Health,Rural,Moderate,0,44200,14-04-2023,1
+Employed,45-54,Bachelor's,Retail,Urban,High,0,137100,15-04-2023,0
+Employed,18-24,Master's,Health,Urban,High,0,77200,16-04-2023,1
+Unemployed,25-34,Bachelor's,Health,Urban,Low,16,73800,17-04-2023,0
+Employed,25-34,Master's,Retail,Urban,Low,0,77200,18-04-2023,1
+Employed,18-24,Diploma,Technology,Delhi,High,0,40300,19-04-2023,1
+Unknown,18-24,Master's,Health,Mumbai,Medium,26,25900,20-04-2023,0
+Unknown,25-34,Bachelor's,Education,Unknown,High,5,68500,21-04-2023,0
+Unemployed,35-44,Ph.D,Finance,Delhi,Low,28,44700,22-04-2023,0
+Unemployed,18-24,Ph.D,Health,Urban,High,10,20200,23-04-2023,0
+Employed,25-34,Bachelor's,Unknown,Urban,Medium,1,130200,24-04-2023,0
+Employed,25-34,Master's,Education,Suburban,Low,15,7600,25-04-2023,0
+Unemployed,45-54,High School,Finance,Delhi,Low,0,109500,26-04-2023,1
+Employed,25-34,Ph.D,Retail,Urban,Low,0,26900,27-04-2023,1
+Employed,35-44,High School,Technology,Rural,Low,7,21000,28-04-2023,0
+Unknown,25-34,Bachelor's,Finance,Urban,Medium,0,5400,29-04-2023,1
+Employed,18-24,Ph.D,Unknown,Mumbai,High,0,35200,30-04-2023,1
+Employed,18-24,Master's,Health,Suburban,Moderate,0,77200,05-01-2023,1
+Employed,45-54,Ph.D,Technology,Hyderabad,High,18,10500,05-02-2023,0
+Unknown,45-54,High School,Health,Urban,High,0,123100,05-03-2023,0
+Employed,18-24,High School,Technology,Mumbai,Medium,8,43400,05-04-2023,0
+Employed,45-54,Bachelor's,Finance,Unknown,Medium,20,79000,05-05-2023,0
+Employed,25-34,Diploma,Education,Urban,High,0,125300,05-06-2023,1
+Unemployed,25-34,Ph.D,Technology,Urban,Medium,23,11500,05-07-2023,0
+Unemployed,55+,Ph.D,Technology,Unknown,Medium,0,77200,05-08-2023,1
+Employed,18-24,High School,Health,Bangalore,Low,6,77200,05-09-2023,0
+Unemployed,35-44,High School,Retail,Hyderabad,Moderate,0,23500,05-10-2023,1
+Unemployed,18-24,Bachelor's,Education,Delhi,Unknown,0,54800,05-11-2023,1
+Unknown,35-44,Bachelor's,Finance,Unknown,Medium,0,140000,05-12-2023,1
+Unemployed,18-24,Master's,Finance,Urban,Low,0,77200,13-05-2023,1
+Unknown,45-54,High School,Retail,Urban,High,0,110800,14-05-2023,1
+Employed,25-34,Master's,Finance,Suburban,Unknown,11,67000,15-05-2023,0
+Employed,25-34,High School,Finance,Bangalore,Unknown,0,109800,16-05-2023,1
+Employed,45-54,Ph.D,Health,Urban,Low,0,77200,17-05-2023,1
+Employed,18-24,Bachelor's,Retail,Bangalore,Unknown,18,77200,18-05-2023,0
+Unemployed,35-44,Master's,Retail,Mumbai,Medium,0,65300,19-05-2023,1
+Employed,35-44,High School,Technology,Urban,Low,0,76500,20-05-2023,1
+Employed,25-34,Bachelor's,Technology,Hyderabad,Low,5,141000,21-05-2023,0
+Employed,18-24,Diploma,Health,Delhi,High,0,8000,22-05-2023,1
+Unemployed,25-34,Bachelor's,Health,Bangalore,Unknown,0,52800,23-05-2023,1
+Employed,25-34,Bachelor's,Education,Suburban,Unknown,0,96300,24-05-2023,1
+Employed,18-24,Bachelor's,Retail,Bangalore,High,0,103700,25-05-2023,0
+Employed,25-34,Bachelor's,Education,Rural,Low,0,100700,26-05-2023,1
+Unemployed,18-24,Master's,Finance,Urban,High,17,122200,27-05-2023,0
+Unemployed,25-34,High School,Finance,Unknown,Moderate,0,77200,28-05-2023,1
+Employed,25-34,Bachelor's,Health,Rural,Unknown,0,22700,29-05-2023,1
+Employed,18-24,Ph.D,Health,Urban,Medium,28,77200,30-05-2023,0
+Unemployed,18-24,Bachelor's,Technology,Bangalore,Moderate,0,89900,31-05-2023,1
+Employed,18-24,Master's,Unknown,Delhi,Low,30,65200,06-01-2023,0
+Employed,18-24,High School,Health,Delhi,High,0,77200,06-02-2023,1
+Employed,25-34,Diploma,Retail,Hyderabad,High,0,97100,06-03-2023,1
+Unknown,18-24,High School,Education,Bangalore,Unknown,5,40400,06-04-2023,0
+Employed,18-24,Master's,Retail,Suburban,High,0,102600,06-05-2023,1
+Unemployed,55+,Master's,Retail,Urban,High,0,125900,06-06-2023,1
+Unemployed,25-34,Bachelor's,Finance,Bangalore,Unknown,5,135500,06-07-2023,0
+Employed,55+,Master's,Education,Rural,Medium,0,77200,06-08-2023,1
+Employed,25-34,Bachelor's,Education,Hyderabad,Unknown,0,22400,06-09-2023,0
+Unemployed,45-54,Bachelor's,Health,Unknown,Moderate,0,50000,06-10-2023,1
+Employed,55+,Bachelor's,Health,Urban,Unknown,0,81200,06-11-2023,1
+Employed,55+,Master's,Retail,Unknown,High,0,119200,06-12-2023,1
+Employed,35-44,Diploma,Retail,Hyderabad,High,0,106600,13-06-2023,1
+Employed,18-24,Master's,Health,Mumbai,Moderate,3,44700,14-06-2023,0
+Unknown,25-34,Diploma,Education,Bangalore,Moderate,19,37600,15-06-2023,0
+Unemployed,18-24,Bachelor's,Health,Hyderabad,High,0,131300,16-06-2023,1
+Employed,18-24,Ph.D,Education,Suburban,Medium,0,118300,17-06-2023,1
+Employed,25-34,Ph.D,Retail,Urban,Low,0,75300,18-06-2023,1
+Unemployed,55+,Diploma,Technology,Unknown,High,19,53300,19-06-2023,0
+Unemployed,18-24,Bachelor's,Health,Urban,Low,0,88400,20-06-2023,1
+Unemployed,55+,Master's,Education,Mumbai,Low,19,110800,21-06-2023,0
+Unemployed,55+,Bachelor's,Education,Hyderabad,Low,28,115100,22-06-2023,0
+Employed,25-34,Bachelor's,Education,Hyderabad,Unknown,9,11800,23-06-2023,0
+Employed,55+,High School,Retail,Unknown,High,0,41000,24-06-2023,1
+Unemployed,35-44,Ph.D,Retail,Urban,High,23,16400,25-06-2023,0
+Unemployed,18-24,Master's,Technology,Hyderabad,Low,18,80100,26-06-2023,0
+Unemployed,25-34,High School,Retail,Urban,Unknown,26,77200,27-06-2023,0
+Unemployed,45-54,Bachelor's,Retail,Urban,High,0,21200,28-06-2023,1
+Unemployed,18-24,High School,Technology,Urban,Low,0,12500,29-06-2023,1
+Unemployed,45-54,Ph.D,Retail,Suburban,High,0,70700,30-06-2023,1
+Unemployed,18-24,High School,Retail,Suburban,Low,29,96000,07-01-2023,0
+Employed,18-24,Master's,Health,Suburban,Low,0,123200,07-02-2023,1
+Employed,25-34,Master's,Unknown,Suburban,Unknown,0,77200,07-03-2023,1
+Unemployed,35-44,Ph.D,Health,Urban,Medium,5,54200,07-04-2023,0
+Unemployed,55+,Master's,Health,Suburban,Medium,0,24000,07-05-2023,1
+Unemployed,55+,Bachelor's,Health,Rural,Unknown,0,65100,07-06-2023,1
+Unknown,25-34,Master's,Unknown,Suburban,High,0,85900,07-07-2023,1
+Unknown,18-24,Bachelor's,Health,Suburban,High,0,67000,07-08-2023,1
+Unemployed,55+,Bachelor's,Finance,Mumbai,Moderate,0,114100,07-09-2023,1
+Employed,25-34,High School,Education,Mumbai,Medium,0,30100,07-10-2023,1
+Unemployed,18-24,Bachelor's,Technology,Bangalore,Low,17,139100,07-11-2023,0
+Unemployed,18-24,High School,Retail,Rural,High,0,140500,07-12-2023,1
+Unemployed,18-24,Bachelor's,Health,Hyderabad,Low,0,60500,13-07-2023,1
+Employed,18-24,High School,Technology,Delhi,Low,0,58000,14-07-2023,1
+Employed,18-24,Diploma,Finance,Mumbai,Moderate,24,118200,15-07-2023,0
+Employed,18-24,High School,Technology,Mumbai,High,29,77200,16-07-2023,0
+Employed,45-54,Bachelor's,Finance,Urban,High,24,96400,17-07-2023,0
+Employed,25-34,Bachelor's,Technology,Suburban,Medium,14,77200,18-07-2023,0
+Unemployed,18-24,Master's,Retail,Delhi,High,0,77200,19-07-2023,1
+Employed,55+,Diploma,Education,Urban,Low,0,116300,20-07-2023,1
+Employed,45-54,Bachelor's,Retail,Unknown,Medium,29,77200,21-07-2023,0
+Employed,18-24,Bachelor's,Education,Mumbai,Medium,0,66400,22-07-2023,1
+Unknown,25-34,Diploma,Finance,Mumbai,Medium,13,32900,23-07-2023,0
+Unemployed,35-44,Bachelor's,Health,Urban,Medium,0,125900,24-07-2023,1
+Employed,18-24,Bachelor's,Unknown,Urban,Moderate,22,82700,25-07-2023,0
+Unknown,55+,Bachelor's,Retail,Bangalore,High,6,77200,26-07-2023,0
+Unemployed,35-44,Bachelor's,Unknown,Rural,Unknown,28,102300,27-07-2023,0
+Employed,25-34,Ph.D,Health,Delhi,High,0,121300,28-07-2023,1
+Unknown,18-24,Ph.D,Education,Unknown,Low,20,64500,29-07-2023,0
+Unemployed,25-34,Diploma,Retail,Urban,Low,0,75200,30-07-2023,1
+Unemployed,45-54,Bachelor's,Health,Rural,Moderate,11,74200,31-07-2023,0
+Unemployed,55+,Master's,Technology,Suburban,Moderate,18,127100,08-01-2023,0
+Employed,25-34,High School,Education,Rural,High,14,68600,08-02-2023,0
+Employed,25-34,Diploma,Health,Delhi,Unknown,0,77200,08-03-2023,1
+Unknown,25-34,Ph.D,Technology,Mumbai,Unknown,0,37700,08-04-2023,1
+Employed,35-44,Bachelor's,Health,Delhi,Low,0,76000,08-05-2023,1
+Employed,18-24,Ph.D,Education,Delhi,High,24,77200,08-06-2023,0
+Employed,55+,Ph.D,Education,Hyderabad,High,21,31500,08-07-2023,0
+Unemployed,25-34,Bachelor's,Health,Rural,Low,0,126700,08-08-2023,1
+Unemployed,55+,Ph.D,Finance,Hyderabad,Unknown,0,77200,08-09-2023,0
+Unknown,35-44,Diploma,Technology,Mumbai,Low,13,6500,08-10-2023,0
+Unknown,45-54,Bachelor's,Retail,Hyderabad,High,0,45500,08-11-2023,1
+Employed,18-24,Bachelor's,Retail,Hyderabad,Medium,20,22300,08-12-2023,0
+Unknown,18-24,Bachelor's,Technology,Urban,High,0,6500,13-08-2023,1
+Unemployed,45-54,High School,Health,Urban,High,0,77200,14-08-2023,1
+Employed,25-34,Master's,Technology,Hyderabad,High,27,77200,15-08-2023,0
+Unemployed,18-24,Bachelor's,Retail,Urban,High,22,107400,16-08-2023,0
+Unemployed,18-24,Bachelor's,Technology,Bangalore,Low,0,83800,17-08-2023,1
+Unemployed,18-24,High School,Retail,Delhi,High,25,70400,18-08-2023,0
+Employed,25-34,Ph.D,Technology,Hyderabad,Low,2,105700,19-08-2023,0
+Unemployed,35-44,Diploma,Unknown,Mumbai,Moderate,10,11300,20-08-2023,0
+Employed,25-34,High School,Education,Unknown,Moderate,0,77200,21-08-2023,1
+Unemployed,45-54,Bachelor's,Health,Urban,High,22,77200,22-08-2023,0
+Unemployed,18-24,Bachelor's,Finance,Delhi,High,7,17600,23-08-2023,0
+Unemployed,18-24,Master's,Retail,Urban,Moderate,0,8000,24-08-2023,1
+Employed,18-24,Master's,Finance,Delhi,High,29,77200,25-08-2023,0
+Employed,45-54,Bachelor's,Education,Mumbai,Low,28,7100,26-08-2023,0
+Unemployed,18-24,Ph.D,Technology,Unknown,Low,27,35500,27-08-2023,0
+Unemployed,45-54,Ph.D,Finance,Unknown,Low,0,96600,28-08-2023,0
+Employed,45-54,Ph.D,Technology,Unknown,High,0,136200,29-08-2023,1
+Employed,18-24,Master's,Health,Unknown,High,15,35100,30-08-2023,0
+Unemployed,18-24,Bachelor's,Education,Mumbai,High,0,39900,31-08-2023,1
+Employed,18-24,Diploma,Retail,Bangalore,High,0,77600,09-01-2023,1
+Unknown,18-24,Master's,Retail,Delhi,Unknown,7,15000,09-02-2023,0
+Unknown,18-24,Bachelor's,Health,Urban,Low,0,92500,09-03-2023,1
+Unemployed,25-34,Master's,Health,Rural,High,0,106800,09-04-2023,1
+Unemployed,18-24,Bachelor's,Technology,Urban,Medium,0,79900,09-05-2023,1
+Unknown,25-34,Bachelor's,Finance,Bangalore,Moderate,0,125300,09-06-2023,1
+Unemployed,25-34,Bachelor's,Finance,Hyderabad,High,0,77200,09-07-2023,1
+Unemployed,25-34,Master's,Technology,Hyderabad,Medium,23,102200,09-08-2023,0
+Employed,45-54,Bachelor's,Unknown,Urban,High,0,82300,09-09-2023,1
+Employed,25-34,Ph.D,Health,Mumbai,Low,23,102800,09-10-2023,0
+Employed,18-24,Bachelor's,Education,Suburban,High,17,84100,09-11-2023,0
+Employed,18-24,Master's,Health,Hyderabad,Low,6,68500,09-12-2023,0
+Unemployed,18-24,High School,Finance,Hyderabad,Medium,0,77200,13-09-2023,1
+Unknown,18-24,Bachelor's,Technology,Suburban,Moderate,1,126900,14-09-2023,0
+Employed,18-24,High School,Unknown,Urban,Moderate,6,120300,15-09-2023,0
+Employed,18-24,Master's,Technology,Urban,Low,0,37000,16-09-2023,1
+Employed,25-34,Ph.D,Retail,Bangalore,High,0,119400,17-09-2023,1
+Employed,18-24,Ph.D,Health,Rural,Unknown,30,144200,18-09-2023,0
+Employed,18-24,Bachelor's,Finance,Unknown,Moderate,29,37500,19-09-2023,0
+Employed,35-44,Diploma,Health,Unknown,Medium,0,26100,20-09-2023,1
+Unemployed,35-44,Master's,Finance,Unknown,Unknown,3,104000,21-09-2023,0
+Employed,45-54,High School,Education,Bangalore,High,6,66200,22-09-2023,0
+Unemployed,18-24,Diploma,Finance,Unknown,Moderate,8,106700,23-09-2023,0
+Unemployed,55+,Bachelor's,Finance,Hyderabad,Medium,5,88000,24-09-2023,0
+Employed,25-34,Bachelor's,Technology,Hyderabad,High,26,103000,25-09-2023,0
+Employed,18-24,Ph.D,Unknown,Suburban,High,13,114200,26-09-2023,0
+Employed,25-34,Ph.D,Retail,Suburban,Low,0,8900,27-09-2023,1
+Unknown,45-54,Ph.D,Health,Rural,Moderate,0,44300,28-09-2023,1
+Unknown,18-24,Ph.D,Technology,Unknown,Low,0,104400,29-09-2023,1
+Unemployed,45-54,Ph.D,Retail,Unknown,High,0,77200,30-09-2023,0
+Employed,18-24,Diploma,Retail,Urban,Unknown,14,129800,10-01-2023,0
+Unknown,25-34,Bachelor's,Retail,Mumbai,High,0,66100,10-02-2023,1
+Employed,18-24,Bachelor's,Finance,Bangalore,Low,0,114500,10-03-2023,1
+Unemployed,18-24,High School,Retail,Mumbai,Low,0,112900,10-04-2023,1
+Employed,18-24,Ph.D,Unknown,Mumbai,Low,3,88300,10-05-2023,0
+Employed,18-24,Bachelor's,Retail,Rural,High,0,34400,10-06-2023,1
+Employed,25-34,High School,Retail,Delhi,Low,26,144200,10-07-2023,0
+Employed,45-54,Bachelor's,Technology,Suburban,Low,0,8700,10-08-2023,1
+Unemployed,18-24,Master's,Technology,Urban,Moderate,0,13900,10-09-2023,1
+Unemployed,18-24,Bachelor's,Health,Unknown,Low,4,77200,10-10-2023,0
+Unemployed,25-34,High School,Finance,Mumbai,Unknown,0,77200,10-11-2023,1
+Employed,18-24,Bachelor's,Finance,Urban,High,17,78200,10-12-2023,0
+Unemployed,45-54,Diploma,Technology,Bangalore,High,0,135100,13-10-2023,1
+Unemployed,18-24,Bachelor's,Education,Urban,Moderate,0,77200,14-10-2023,1
+Employed,35-44,Ph.D,Unknown,Suburban,Low,0,77200,15-10-2023,1
+Employed,55+,Ph.D,Finance,Suburban,Medium,7,109300,16-10-2023,0
+Unemployed,25-34,Diploma,Unknown,Delhi,High,0,57800,17-10-2023,1
+Employed,25-34,Master's,Unknown,Mumbai,High,0,77200,18-10-2023,1
+Unknown,18-24,Bachelor's,Health,Unknown,High,0,113000,19-10-2023,1
+Employed,25-34,Bachelor's,Retail,Delhi,High,0,32100,20-10-2023,1
+Unemployed,18-24,High School,Finance,Mumbai,Low,3,12600,21-10-2023,0
+Employed,25-34,Diploma,Retail,Hyderabad,High,0,71800,22-10-2023,1
+Unemployed,25-34,Ph.D,Technology,Hyderabad,Low,22,77200,23-10-2023,0
+Employed,25-34,Ph.D,Technology,Urban,Moderate,0,101500,24-10-2023,1
+Employed,25-34,Master's,Health,Bangalore,Unknown,30,30500,25-10-2023,0
+Unknown,18-24,Bachelor's,Health,Suburban,Low,12,78300,26-10-2023,0
+Unemployed,18-24,Master's,Unknown,Urban,High,24,98200,27-10-2023,0
+Employed,45-54,Bachelor's,Education,Suburban,Unknown,22,105000,28-10-2023,0
+Unemployed,25-34,Ph.D,Health,Urban,High,21,141700,29-10-2023,0
+Employed,35-44,Bachelor's,Finance,Suburban,Unknown,0,146900,30-10-2023,1
+Employed,55+,Bachelor's,Retail,Urban,Medium,0,22100,31-10-2023,1
+Unknown,45-54,High School,Health,Hyderabad,Unknown,13,83800,11-01-2023,0
+Unemployed,18-24,Ph.D,Unknown,Delhi,Medium,0,133600,11-02-2023,1
+Employed,18-24,High School,Retail,Rural,Low,15,102800,11-03-2023,0
+Employed,45-54,Ph.D,Finance,Urban,High,25,89300,11-04-2023,0
+Unemployed,25-34,Master's,Health,Urban,Low,0,61200,11-05-2023,1
+Unemployed,18-24,Bachelor's,Technology,Delhi,Unknown,2,108300,11-06-2023,0
+Unemployed,25-34,High School,Unknown,Urban,High,0,128500,11-07-2023,1
+Employed,18-24,Ph.D,Unknown,Urban,High,0,117600,11-08-2023,1
+Employed,25-34,High School,Retail,Rural,Medium,0,21400,11-09-2023,1
+Unemployed,35-44,Bachelor's,Technology,Urban,Low,6,137300,11-10-2023,0
+Unemployed,55+,Ph.D,Finance,Bangalore,Low,0,62300,11-11-2023,1
+Employed,18-24,High School,Health,Mumbai,Unknown,15,88500,11-12-2023,0
+Unemployed,18-24,High School,Education,Unknown,Low,0,77200,13-11-2023,1
+Unemployed,25-34,Ph.D,Finance,Hyderabad,Low,23,141200,14-11-2023,0
+Unemployed,18-24,Master's,Finance,Unknown,Low,0,142300,15-11-2023,1
+Unknown,25-34,Ph.D,Education,Mumbai,Low,1,115000,16-11-2023,0
+Unemployed,55+,Master's,Technology,Bangalore,High,21,77200,17-11-2023,0
+Employed,45-54,Ph.D,Finance,Suburban,Moderate,0,89600,18-11-2023,0
+Unemployed,35-44,Master's,Education,Suburban,Moderate,0,42700,19-11-2023,0
+Employed,25-34,Bachelor's,Education,Mumbai,Low,18,77200,20-11-2023,0
+Employed,55+,Master's,Finance,Rural,Medium,25,38000,21-11-2023,0
+Unemployed,18-24,High School,Health,Delhi,Moderate,20,39800,22-11-2023,0
+Unknown,45-54,Bachelor's,Unknown,Hyderabad,Medium,1,31000,23-11-2023,0
+Employed,35-44,Bachelor's,Finance,Unknown,High,12,61500,24-11-2023,0
+Employed,35-44,Master's,Unknown,Suburban,Medium,28,56800,25-11-2023,0
+Employed,35-44,Ph.D,Health,Suburban,Unknown,7,15900,26-11-2023,0
+Unemployed,55+,Diploma,Retail,Urban,Moderate,20,96600,27-11-2023,0
+Unemployed,55+,Diploma,Technology,Delhi,High,0,77200,28-11-2023,1
+Unemployed,25-34,Ph.D,Health,Bangalore,Unknown,0,96100,29-11-2023,1
+Employed,35-44,Diploma,Unknown,Rural,High,0,77200,30-11-2023,1
+Employed,18-24,Bachelor's,Finance,Bangalore,Unknown,26,72400,12-01-2023,0
+Unemployed,55+,Ph.D,Unknown,Delhi,Medium,0,143000,12-02-2023,1
+Employed,35-44,Master's,Health,Hyderabad,High,0,35700,12-03-2023,1
+Unknown,18-24,Bachelor's,Unknown,Suburban,High,9,77200,12-04-2023,0
+Unemployed,18-24,Bachelor's,Retail,Urban,Unknown,13,8700,12-05-2023,0
+Unknown,25-34,Diploma,Technology,Unknown,High,22,141800,12-06-2023,0
+Unemployed,35-44,Bachelor's,Health,Urban,Low,0,21500,12-07-2023,1
+Unemployed,35-44,High School,Finance,Unknown,Medium,4,126000,12-08-2023,0
+Employed,18-24,Ph.D,Health,Hyderabad,Medium,0,77200,12-09-2023,1
+Employed,25-34,Master's,Unknown,Unknown,Medium,0,92700,12-10-2023,1
+Unemployed,25-34,Ph.D,Retail,Urban,Moderate,0,77200,12-11-2023,1
+Unemployed,25-34,Master's,Finance,Delhi,High,0,139900,12-12-2023,1
+Employed,55+,Ph.D,Retail,Urban,High,0,26900,13-12-2023,1
+Unemployed,18-24,Master's,Technology,Mumbai,Low,16,77200,14-12-2023,0
+Employed,25-34,Bachelor's,Unknown,Urban,High,3,5400,15-12-2023,0
+Unemployed,55+,High School,Finance,Unknown,Low,0,81100,16-12-2023,1
+Unemployed,55+,Bachelor's,Education,Mumbai,Medium,16,77200,17-12-2023,0
+Unemployed,45-54,Bachelor's,Retail,Bangalore,High,14,139700,18-12-2023,0
+Unemployed,45-54,Bachelor's,Finance,Suburban,Low,0,112900,19-12-2023,1
+Employed,55+,Master's,Unknown,Mumbai,Moderate,30,109900,20-12-2023,0
+Employed,18-24,High School,Finance,Suburban,Medium,0,112400,21-12-2023,1
+Employed,18-24,Bachelor's,Unknown,Suburban,Moderate,26,108300,22-12-2023,0
+Employed,18-24,Ph.D,Education,Delhi,High,0,71400,23-12-2023,1
+Unemployed,18-24,Bachelor's,Education,Urban,Moderate,0,17600,24-12-2023,1
+Unemployed,18-24,Master's,Education,Suburban,Low,10,51000,25-12-2023,0
+Unemployed,25-34,High School,Finance,Delhi,High,0,109800,26-12-2023,1
+Unemployed,18-24,Master's,Finance,Mumbai,High,0,111300,27-12-2023,1
+Unknown,18-24,Master's,Education,Unknown,Medium,22,92900,28-12-2023,0
+Unknown,55+,Bachelor's,Technology,Urban,High,24,28100,29-12-2023,0
+Employed,35-44,Bachelor's,Education,Suburban,Low,16,100400,30-12-2023,0
+Employed,45-54,Ph.D,Finance,Suburban,Unknown,30,77200,31-12-2023,0
+Employed,25-34,Bachelor's,Retail,Bangalore,Low,0,138600,01-01-2024,1
+Unemployed,25-34,High School,Health,Hyderabad,Moderate,11,77200,01-02-2024,0
+Unknown,18-24,Bachelor's,Health,Delhi,Moderate,30,40100,01-03-2024,0
+Employed,55+,Bachelor's,Health,Delhi,Moderate,0,104800,01-04-2024,1
+Unemployed,35-44,Master's,Unknown,Bangalore,Low,7,95700,01-05-2024,0
+Unknown,18-24,High School,Finance,Hyderabad,Unknown,0,36700,01-06-2024,1
+Employed,18-24,High School,Retail,Bangalore,Unknown,28,77200,01-07-2024,0
+Unemployed,45-54,Ph.D,Education,Suburban,High,13,77200,01-08-2024,0
+Unemployed,45-54,Diploma,Health,Hyderabad,High,0,116000,01-09-2024,1
+Unemployed,45-54,Master's,Education,Rural,Moderate,2,29300,01-10-2024,0
+Unemployed,18-24,High School,Unknown,Bangalore,High,0,24700,01-11-2024,1
+Employed,55+,Ph.D,Retail,Mumbai,Low,0,36200,01-12-2024,1
+Unemployed,25-34,Master's,Education,Delhi,Medium,10,17800,13-01-2024,0
+Unemployed,18-24,Master's,Health,Urban,Medium,11,52900,14-01-2024,0
+Unemployed,35-44,Master's,Retail,Unknown,Low,0,141000,15-01-2024,1
+Unemployed,45-54,High School,Retail,Rural,High,0,90300,16-01-2024,1
+Employed,25-34,Bachelor's,Finance,Urban,Unknown,30,139000,17-01-2024,0
+Employed,35-44,Bachelor's,Technology,Bangalore,High,0,63200,18-01-2024,1
+Unemployed,18-24,Ph.D,Technology,Urban,Moderate,0,94400,19-01-2024,1
+Unemployed,35-44,Ph.D,Technology,Delhi,Low,0,34800,20-01-2024,0
+Unknown,25-34,Master's,Finance,Rural,High,0,61200,21-01-2024,1
+Employed,35-44,Bachelor's,Health,Rural,High,29,138400,22-01-2024,0
+Employed,18-24,High School,Technology,Urban,Medium,0,97300,23-01-2024,1
+Unemployed,18-24,High School,Health,Mumbai,Moderate,29,64300,24-01-2024,0
+Employed,25-34,Bachelor's,Unknown,Bangalore,Moderate,0,59100,25-01-2024,1
+Unemployed,18-24,Master's,Retail,Suburban,Unknown,19,92700,26-01-2024,0
+Unemployed,25-34,Master's,Retail,Urban,Moderate,24,64900,27-01-2024,0
+Unemployed,18-24,Master's,Technology,Delhi,High,0,45800,28-01-2024,1
+Unknown,25-34,Master's,Retail,Urban,High,26,120000,29-01-2024,0
+Employed,35-44,Bachelor's,Technology,Mumbai,High,11,134400,30-01-2024,0
+Unemployed,25-34,Bachelor's,Education,Bangalore,Low,1,106500,31-01-2024,0
+Unemployed,55+,Master's,Unknown,Bangalore,Unknown,0,140000,02-01-2024,1
+Employed,18-24,Master's,Retail,Urban,Low,16,77200,02-02-2024,0
+Unknown,18-24,Master's,Education,Delhi,Medium,0,77200,02-03-2024,1
+Employed,45-54,Bachelor's,Education,Hyderabad,Low,0,86300,02-04-2024,1
+Unemployed,35-44,Ph.D,Retail,Suburban,Moderate,0,39500,02-05-2024,1
+Unemployed,25-34,Bachelor's,Retail,Delhi,Medium,0,71000,02-06-2024,1
+Unemployed,18-24,Bachelor's,Health,Unknown,Low,29,77200,02-07-2024,0
+Employed,18-24,Master's,Health,Delhi,Moderate,0,131000,02-08-2024,1
+Employed,18-24,Ph.D,Education,Mumbai,High,0,42600,02-09-2024,1
+Unknown,18-24,Bachelor's,Technology,Mumbai,High,10,86700,02-10-2024,0
+Unemployed,18-24,Bachelor's,Education,Urban,High,0,77200,02-11-2024,1
+Employed,25-34,Master's,Unknown,Rural,Moderate,0,21500,02-12-2024,1
+Unemployed,18-24,Diploma,Unknown,Rural,Low,15,100400,13-02-2024,0
+Employed,45-54,Master's,Technology,Mumbai,High,0,77200,14-02-2024,1
+Employed,45-54,Ph.D,Retail,Rural,Unknown,15,111300,15-02-2024,0
+Employed,45-54,High School,Finance,Rural,High,0,77200,16-02-2024,1
+Employed,18-24,Master's,Finance,Urban,High,23,100900,17-02-2024,0
+Employed,25-34,Bachelor's,Education,Delhi,Unknown,0,36600,18-02-2024,1
+Unemployed,18-24,Ph.D,Retail,Suburban,High,5,46300,19-02-2024,0
+Employed,25-34,Ph.D,Technology,Suburban,Medium,19,77200,20-02-2024,0
+Unemployed,25-34,Ph.D,Technology,Urban,Medium,0,77200,21-02-2024,1
+Employed,18-24,Master's,Technology,Rural,Low,0,115600,22-02-2024,1
+Unemployed,45-54,Ph.D,Retail,Unknown,Low,0,77200,23-02-2024,1
+Unemployed,18-24,High School,Health,Suburban,Moderate,30,8600,24-02-2024,0
+Unknown,35-44,High School,Education,Bangalore,High,0,117600,25-02-2024,1
+Employed,35-44,High School,Finance,Bangalore,Low,0,12400,26-02-2024,1
+Employed,45-54,Bachelor's,Education,Hyderabad,High,5,119200,27-02-2024,0
+Unemployed,18-24,Master's,Technology,Hyderabad,High,0,109300,28-02-2024,1
+Employed,45-54,Master's,Retail,Hyderabad,Moderate,0,84700,29-02-2024,1
+Employed,18-24,Bachelor's,Finance,Urban,Low,0,9100,03-01-2024,1
+Employed,18-24,Bachelor's,Education,Urban,Unknown,9,88800,03-02-2024,0
+Unemployed,25-34,Bachelor's,Technology,Hyderabad,Moderate,2,16000,03-03-2024,0
+Employed,25-34,High School,Retail,Unknown,Low,0,58000,03-04-2024,1
+Unemployed,18-24,Master's,Education,Suburban,Low,6,18300,03-05-2024,0
+Unemployed,55+,Bachelor's,Technology,Rural,Medium,0,77200,03-06-2024,1
+Unemployed,18-24,Bachelor's,Health,Suburban,High,0,77200,03-07-2024,1
+Employed,18-24,High School,Finance,Unknown,High,0,77200,03-08-2024,1
+Unemployed,18-24,High School,Education,Hyderabad,Low,20,14700,03-09-2024,0
+Employed,18-24,High School,Retail,Bangalore,Low,21,77200,03-10-2024,0
+Employed,18-24,High School,Health,Urban,Medium,0,117800,03-11-2024,1
+Unemployed,55+,Master's,Finance,Bangalore,Moderate,0,50800,03-12-2024,1
+Unemployed,55+,Diploma,Health,Delhi,High,4,73300,13-03-2024,0
+Employed,25-34,Master's,Health,Bangalore,Low,0,17700,14-03-2024,1
+Unemployed,25-34,Master's,Finance,Urban,Moderate,3,77200,15-03-2024,0
+Employed,45-54,Bachelor's,Retail,Hyderabad,High,23,120500,16-03-2024,0
+Employed,25-34,Ph.D,Finance,Urban,Low,0,15000,17-03-2024,1
+Employed,18-24,Master's,Technology,Mumbai,Low,14,21300,18-03-2024,0
+Unemployed,45-54,Bachelor's,Unknown,Delhi,Low,0,116000,19-03-2024,1
+Employed,18-24,Master's,Technology,Suburban,Low,16,77200,20-03-2024,0
+Unemployed,18-24,Bachelor's,Finance,Rural,High,7,121300,21-03-2024,0
+Employed,18-24,Diploma,Retail,Delhi,Medium,3,103300,22-03-2024,0
+Employed,25-34,Ph.D,Technology,Urban,High,29,90500,23-03-2024,0
+Unknown,45-54,High School,Health,Mumbai,Unknown,4,131700,24-03-2024,0
+Unknown,25-34,High School,Unknown,Bangalore,Medium,0,20600,25-03-2024,1
+Employed,25-34,Bachelor's,Health,Mumbai,High,0,135400,26-03-2024,1
+Unemployed,25-34,Ph.D,Retail,Urban,High,0,47700,27-03-2024,1
+Employed,18-24,High School,Technology,Bangalore,Unknown,19,130300,28-03-2024,0
+Employed,25-34,High School,Health,Urban,High,29,144500,29-03-2024,0
+Unemployed,18-24,High School,Unknown,Mumbai,Moderate,0,106600,30-03-2024,1
+Unknown,18-24,Bachelor's,Finance,Delhi,High,30,75200,31-03-2024,0
+Unemployed,35-44,Master's,Technology,Suburban,High,0,5100,04-01-2024,1
+Unknown,35-44,Ph.D,Health,Hyderabad,Low,7,145100,04-02-2024,0
+Unknown,25-34,High School,Health,Unknown,Moderate,0,57500,04-03-2024,1
+Employed,25-34,Master's,Finance,Urban,High,0,74500,04-04-2024,1
+Unemployed,55+,Master's,Finance,Suburban,High,0,105900,04-05-2024,1
+Unknown,18-24,Diploma,Technology,Mumbai,High,17,28200,04-06-2024,0
+Unemployed,45-54,Ph.D,Technology,Delhi,Medium,0,84500,04-07-2024,1
+Unemployed,55+,High School,Health,Bangalore,High,0,147100,04-08-2024,1
+Unknown,25-34,Bachelor's,Technology,Suburban,High,17,10500,04-09-2024,0
+Employed,45-54,Bachelor's,Finance,Urban,Low,16,86900,04-10-2024,0
+Unemployed,25-34,Bachelor's,Finance,Hyderabad,Low,0,105200,04-11-2024,1
+Employed,35-44,Bachelor's,Technology,Urban,Unknown,0,77200,04-12-2024,1
+Employed,55+,Ph.D,Health,Urban,Moderate,0,134500,13-04-2024,1
+Unknown,35-44,Bachelor's,Education,Rural,High,0,147200,14-04-2024,1
+Unemployed,35-44,Ph.D,Retail,Unknown,Low,0,81500,15-04-2024,1
+Employed,55+,Bachelor's,Technology,Mumbai,Moderate,5,16200,16-04-2024,0
+Employed,35-44,High School,Technology,Bangalore,Moderate,20,136000,17-04-2024,0
+Employed,18-24,High School,Finance,Delhi,Unknown,0,77200,18-04-2024,1
+Unemployed,18-24,Bachelor's,Retail,Bangalore,High,0,29800,19-04-2024,1
+Unemployed,25-34,Diploma,Retail,Bangalore,Unknown,5,77200,20-04-2024,0
+Employed,55+,Ph.D,Unknown,Hyderabad,Moderate,22,115100,21-04-2024,0
+Employed,45-54,Bachelor's,Health,Suburban,Moderate,0,75100,22-04-2024,0
+Employed,25-34,Bachelor's,Health,Urban,High,17,98200,23-04-2024,0
+Unemployed,55+,Ph.D,Unknown,Suburban,High,18,86000,24-04-2024,0
+Employed,45-54,Bachelor's,Education,Unknown,High,6,29900,25-04-2024,0
+Employed,25-34,Bachelor's,Health,Unknown,Low,1,114500,26-04-2024,0
+Unemployed,45-54,Ph.D,Technology,Urban,Moderate,25,77200,27-04-2024,0
+Unemployed,35-44,Bachelor's,Technology,Unknown,Moderate,0,67500,28-04-2024,1
+Unemployed,18-24,Diploma,Finance,Unknown,Unknown,0,149000,29-04-2024,1
+Employed,18-24,Ph.D,Health,Urban,High,26,6800,30-04-2024,0
+Employed,25-34,Bachelor's,Finance,Bangalore,High,26,64900,05-01-2024,0
+Unemployed,18-24,Bachelor's,Retail,Urban,High,7,146300,05-02-2024,0
+Unemployed,35-44,Bachelor's,Health,Suburban,Moderate,0,55600,05-03-2024,1
+Employed,18-24,Diploma,Finance,Urban,Low,0,77200,05-04-2024,1
+Employed,18-24,Diploma,Retail,Unknown,High,0,77200,05-05-2024,1
+Employed,18-24,Bachelor's,Finance,Mumbai,Low,29,51100,05-06-2024,0
+Unemployed,35-44,Master's,Retail,Urban,High,16,11000,05-07-2024,0
+Employed,55+,Ph.D,Technology,Urban,Medium,19,62800,05-08-2024,0
+Unemployed,18-24,Bachelor's,Health,Delhi,Medium,0,77200,05-09-2024,1
+Employed,18-24,Bachelor's,Technology,Urban,High,26,46000,05-10-2024,0
+Employed,18-24,Master's,Education,Urban,Moderate,24,77200,05-11-2024,0
+Employed,55+,Master's,Technology,Mumbai,Moderate,0,105500,05-12-2024,0
+Unknown,18-24,Bachelor's,Finance,Suburban,High,0,62600,13-05-2024,1
+Employed,25-34,High School,Retail,Urban,High,0,60200,14-05-2024,1
+Unemployed,55+,Bachelor's,Unknown,Suburban,Low,5,87200,15-05-2024,0
+Employed,35-44,Ph.D,Retail,Mumbai,Unknown,0,118000,16-05-2024,1
+Unemployed,18-24,Ph.D,Health,Urban,High,0,77200,17-05-2024,1
+Employed,55+,Diploma,Education,Urban,Low,5,17400,18-05-2024,0
+Employed,25-34,Ph.D,Finance,Urban,Unknown,27,77200,19-05-2024,0
+Unknown,25-34,Ph.D,Health,Hyderabad,Medium,10,77200,20-05-2024,0
+Employed,25-34,Ph.D,Health,Mumbai,Unknown,11,137600,21-05-2024,0
+Unknown,18-24,Ph.D,Health,Rural,Low,14,77200,22-05-2024,0
+Employed,18-24,Bachelor's,Health,Rural,High,0,68800,23-05-2024,1
+Employed,18-24,Bachelor's,Retail,Urban,High,0,107000,24-05-2024,1
+Employed,45-54,High School,Unknown,Urban,Low,7,63500,25-05-2024,0
+Unemployed,18-24,High School,Unknown,Bangalore,Low,0,47400,26-05-2024,0
+Unknown,18-24,Bachelor's,Finance,Urban,Medium,3,99800,27-05-2024,0
+Employed,35-44,Master's,Technology,Suburban,Medium,23,34900,28-05-2024,0
+Employed,35-44,Ph.D,Finance,Bangalore,Medium,0,82800,29-05-2024,1
+Employed,18-24,Ph.D,Technology,Mumbai,Unknown,27,107800,30-05-2024,0
+Unemployed,18-24,Bachelor's,Education,Urban,Low,0,54500,31-05-2024,1
+Employed,18-24,Ph.D,Retail,Urban,Moderate,0,47100,06-01-2024,1
+Employed,18-24,Diploma,Retail,Urban,Low,1,15000,06-02-2024,0
+Employed,18-24,Diploma,Retail,Delhi,Low,0,94500,06-03-2024,1
+Unemployed,18-24,Ph.D,Technology,Unknown,High,0,27200,06-04-2024,1
+Unemployed,18-24,Master's,Retail,Suburban,Low,18,100400,06-05-2024,0
+Unemployed,18-24,Ph.D,Technology,Suburban,High,5,34100,06-06-2024,0
+Unemployed,55+,Bachelor's,Unknown,Mumbai,Medium,0,77200,06-07-2024,1
+Unemployed,45-54,High School,Education,Unknown,Moderate,0,8000,06-08-2024,1
+Unknown,45-54,Bachelor's,Technology,Suburban,Low,0,77200,06-09-2024,1
+Unemployed,35-44,Ph.D,Technology,Hyderabad,Low,0,130500,06-10-2024,1
+Unemployed,35-44,Master's,Finance,Urban,Low,0,122900,06-11-2024,1
+Unemployed,55+,Bachelor's,Health,Mumbai,High,4,93400,06-12-2024,0
+Employed,35-44,Bachelor's,Retail,Urban,Medium,21,77700,13-06-2024,0
+Unemployed,45-54,Master's,Technology,Hyderabad,Low,0,52400,14-06-2024,1
+Unknown,18-24,Bachelor's,Finance,Rural,Low,27,77200,15-06-2024,0
+Unemployed,18-24,High School,Technology,Hyderabad,Moderate,13,37300,16-06-2024,0
+Unemployed,55+,Master's,Education,Urban,High,19,96700,17-06-2024,0
+Employed,55+,Bachelor's,Unknown,Urban,High,0,8200,18-06-2024,1
+Unknown,18-24,Ph.D,Health,Urban,Low,0,77200,19-06-2024,1
+Unemployed,55+,Bachelor's,Finance,Urban,High,11,72100,20-06-2024,0
+Employed,55+,Bachelor's,Technology,Unknown,Moderate,0,9800,21-06-2024,1
+Unemployed,25-34,Diploma,Education,Bangalore,High,0,24600,22-06-2024,1
+Unemployed,55+,Diploma,Education,Bangalore,High,0,133700,23-06-2024,1
+Employed,18-24,High School,Retail,Bangalore,Moderate,0,21400,24-06-2024,1
+Employed,18-24,Ph.D,Retail,Delhi,Medium,0,138700,25-06-2024,0
+Unknown,45-54,Bachelor's,Finance,Mumbai,Unknown,0,125500,26-06-2024,1
+Employed,18-24,High School,Education,Rural,Medium,0,87400,27-06-2024,1
+Unemployed,18-24,Master's,Health,Hyderabad,Low,13,133300,28-06-2024,0
+Employed,45-54,Bachelor's,Finance,Mumbai,High,28,24100,29-06-2024,0
+Employed,25-34,Bachelor's,Finance,Suburban,Moderate,25,64600,30-06-2024,0
+Unknown,25-34,Bachelor's,Technology,Urban,Low,23,108700,07-01-2024,0
+Employed,18-24,Master's,Finance,Unknown,Moderate,0,38500,07-02-2024,1
+Unknown,55+,Bachelor's,Technology,Delhi,Medium,28,40400,07-03-2024,0
+Unemployed,18-24,Bachelor's,Health,Bangalore,Low,20,17200,07-04-2024,0
+Unemployed,18-24,High School,Finance,Bangalore,Medium,0,132900,07-05-2024,1
+Unemployed,35-44,Diploma,Education,Rural,Unknown,13,102800,07-06-2024,0
+Employed,55+,Bachelor's,Finance,Hyderabad,Unknown,25,95600,07-07-2024,0
+Unemployed,25-34,Bachelor's,Finance,Rural,Moderate,0,69500,07-08-2024,1
+Unknown,45-54,Bachelor's,Health,Urban,Moderate,10,86000,07-09-2024,0
+Employed,18-24,Master's,Health,Urban,Unknown,3,140800,07-10-2024,0
+Unemployed,55+,High School,Technology,Hyderabad,High,0,84700,07-11-2024,1
+Unemployed,25-34,Ph.D,Finance,Unknown,High,0,56600,07-12-2024,1
+Unknown,35-44,Bachelor's,Retail,Delhi,High,22,66700,13-07-2024,0
+Unemployed,55+,Master's,Finance,Bangalore,Medium,0,96400,14-07-2024,1
+Employed,18-24,Bachelor's,Retail,Rural,High,0,101400,15-07-2024,0
+Employed,18-24,Bachelor's,Finance,Bangalore,Unknown,21,37300,16-07-2024,0
+Unemployed,35-44,Ph.D,Retail,Bangalore,High,0,124400,17-07-2024,1
+Unemployed,18-24,Bachelor's,Technology,Bangalore,High,0,128000,18-07-2024,1
+Unemployed,45-54,Diploma,Retail,Rural,Low,16,77200,19-07-2024,0
+Employed,18-24,Master's,Health,Hyderabad,Medium,0,34700,20-07-2024,1
+Unemployed,45-54,High School,Technology,Urban,Moderate,0,34700,21-07-2024,1
+Unemployed,45-54,Bachelor's,Technology,Delhi,Low,7,77200,22-07-2024,0
+Unemployed,45-54,High School,Health,Hyderabad,Low,3,77200,23-07-2024,0
+Unemployed,18-24,Bachelor's,Health,Urban,Low,0,117800,24-07-2024,1
+Employed,25-34,Ph.D,Retail,Urban,Medium,0,69500,25-07-2024,1
+Unknown,18-24,Ph.D,Retail,Mumbai,Moderate,18,148400,26-07-2024,0
+Unemployed,25-34,Ph.D,Retail,Urban,Low,0,77200,27-07-2024,1
+Employed,25-34,High School,Retail,Rural,Unknown,0,61600,28-07-2024,1
+Unemployed,18-24,Ph.D,Education,Unknown,Low,0,83100,29-07-2024,1
+Employed,55+,Master's,Education,Mumbai,Low,0,77200,30-07-2024,1
+Unemployed,25-34,Bachelor's,Finance,Rural,Moderate,23,140600,31-07-2024,0
+Employed,18-24,Bachelor's,Education,Hyderabad,Low,28,77200,08-01-2024,0
+Unemployed,25-34,Master's,Unknown,Urban,Low,13,57100,08-02-2024,0
+Employed,55+,Master's,Retail,Suburban,High,4,97800,08-03-2024,0
+Employed,18-24,Ph.D,Retail,Hyderabad,Moderate,0,86600,08-04-2024,0
+Employed,45-54,Bachelor's,Health,Hyderabad,Low,0,77200,08-05-2024,1
+Unemployed,25-34,Ph.D,Health,Urban,Unknown,0,77200,08-06-2024,1
+Employed,18-24,Master's,Health,Urban,Low,27,103400,08-07-2024,0
+Unemployed,55+,Bachelor's,Retail,Hyderabad,High,10,88800,08-08-2024,0
+Unknown,45-54,Bachelor's,Education,Urban,Low,29,133800,08-09-2024,0
+Employed,25-34,Bachelor's,Health,Urban,Unknown,0,36200,08-10-2024,1
+Unemployed,18-24,High School,Finance,Mumbai,Low,0,77200,08-11-2024,1
+Employed,18-24,Master's,Finance,Urban,Medium,0,103800,08-12-2024,1
+Unemployed,18-24,High School,Health,Rural,Low,1,109300,13-08-2024,0
+Unemployed,25-34,Master's,Technology,Hyderabad,High,28,73000,14-08-2024,0
+Unemployed,18-24,Master's,Health,Suburban,High,0,102400,15-08-2024,1
+Unemployed,45-54,Master's,Health,Delhi,Low,0,140300,16-08-2024,1
+Employed,35-44,High School,Health,Urban,High,0,32800,17-08-2024,1
+Employed,45-54,Bachelor's,Health,Delhi,Medium,0,132400,18-08-2024,1
+Employed,55+,Ph.D,Retail,Hyderabad,Unknown,0,15200,19-08-2024,1
+Unemployed,45-54,Bachelor's,Unknown,Urban,High,0,60600,20-08-2024,1
+Unemployed,45-54,Diploma,Retail,Urban,High,19,70900,21-08-2024,0
+Employed,25-34,Master's,Health,Hyderabad,Low,11,132100,22-08-2024,0
+Employed,45-54,High School,Finance,Bangalore,Moderate,0,146900,23-08-2024,1
+Unemployed,35-44,Master's,Health,Delhi,Low,18,74600,24-08-2024,0
+Employed,18-24,Diploma,Finance,Delhi,High,0,145600,25-08-2024,1
+Employed,18-24,Diploma,Technology,Delhi,Unknown,0,77200,26-08-2024,1
+Unemployed,35-44,Ph.D,Technology,Hyderabad,Low,29,30700,27-08-2024,0
+Employed,45-54,Ph.D,Technology,Suburban,High,15,77200,28-08-2024,0
+Employed,55+,Ph.D,Technology,Suburban,High,0,11200,29-08-2024,1
+Unemployed,18-24,Master's,Retail,Bangalore,Medium,0,18100,30-08-2024,1
+Employed,18-24,High School,Education,Urban,High,0,43100,31-08-2024,1
+Unemployed,45-54,Ph.D,Technology,Urban,Medium,0,62600,09-01-2024,1
+Unemployed,25-34,Master's,Unknown,Rural,Unknown,19,137500,09-02-2024,0
+Employed,18-24,Bachelor's,Health,Suburban,Medium,7,87900,09-03-2024,0
+Employed,18-24,Bachelor's,Unknown,Rural,Unknown,28,77200,09-04-2024,0
+Employed,25-34,High School,Finance,Rural,Medium,0,77200,09-05-2024,1
+Employed,25-34,Ph.D,Retail,Suburban,Low,0,118800,09-06-2024,1
+Unemployed,25-34,High School,Education,Bangalore,High,21,144100,09-07-2024,0
+Employed,18-24,Bachelor's,Health,Mumbai,Low,9,77200,09-08-2024,0
+Unemployed,18-24,Bachelor's,Technology,Suburban,Moderate,22,49500,09-09-2024,0
+Unemployed,25-34,Diploma,Health,Unknown,Low,29,117500,09-10-2024,0
+Unemployed,18-24,High School,Technology,Delhi,High,0,109800,09-11-2024,1
+Employed,18-24,Bachelor's,Finance,Urban,High,0,65500,09-12-2024,1
+Unknown,45-54,Ph.D,Technology,Urban,Low,14,30000,13-09-2024,0
+Employed,18-24,Master's,Education,Rural,Medium,0,62100,14-09-2024,1
+Employed,25-34,Master's,Unknown,Urban,Low,14,104400,15-09-2024,0
+Unemployed,18-24,Ph.D,Education,Delhi,Low,0,116100,16-09-2024,1
+Employed,18-24,High School,Technology,Hyderabad,High,0,58700,17-09-2024,1
+Unemployed,18-24,Master's,Technology,Unknown,Moderate,0,19000,18-09-2024,1
+Employed,18-24,Diploma,Retail,Urban,Low,14,143200,19-09-2024,0
+Unknown,25-34,Bachelor's,Retail,Bangalore,Low,0,10100,20-09-2024,1
+Unknown,35-44,Bachelor's,Health,Hyderabad,Medium,22,147100,21-09-2024,0
+Employed,45-54,Bachelor's,Health,Delhi,High,0,77200,22-09-2024,1
+Employed,25-34,Bachelor's,Technology,Hyderabad,High,0,87800,23-09-2024,1
+Employed,55+,High School,Technology,Rural,Low,0,75000,24-09-2024,1
+Unemployed,25-34,Bachelor's,Finance,Bangalore,Medium,14,51800,25-09-2024,0
+Employed,18-24,Bachelor's,Education,Unknown,Moderate,0,77200,26-09-2024,1
+Employed,18-24,High School,Technology,Hyderabad,High,0,96300,27-09-2024,1
+Unemployed,35-44,Ph.D,Retail,Delhi,High,0,64500,28-09-2024,1
+Unemployed,55+,High School,Technology,Delhi,High,9,77200,29-09-2024,0
+Unknown,18-24,Master's,Retail,Urban,Medium,17,77200,30-09-2024,0
+Employed,18-24,Bachelor's,Health,Suburban,High,15,30100,10-01-2024,0
+Unemployed,45-54,Ph.D,Technology,Suburban,Low,0,101500,10-02-2024,1
+Unemployed,25-34,High School,Unknown,Hyderabad,Medium,18,86300,10-03-2024,0
+Employed,55+,High School,Finance,Unknown,High,0,77200,10-04-2024,1
+Unemployed,18-24,Master's,Finance,Hyderabad,High,0,90400,10-05-2024,1
+Unemployed,35-44,Bachelor's,Technology,Mumbai,Low,16,118500,10-06-2024,0
+Employed,18-24,Bachelor's,Education,Delhi,Unknown,2,23900,10-07-2024,0
+Unemployed,25-34,Diploma,Unknown,Mumbai,Low,10,77200,10-08-2024,0
+Employed,18-24,Bachelor's,Health,Bangalore,Moderate,23,113800,10-09-2024,0
+Unemployed,55+,Master's,Technology,Delhi,Low,8,132700,10-10-2024,0
+Employed,25-34,Master's,Technology,Bangalore,High,2,26800,10-11-2024,0
+Unemployed,18-24,Master's,Unknown,Rural,Moderate,10,52200,10-12-2024,0
+Employed,35-44,High School,Health,Mumbai,Unknown,0,55000,13-10-2024,1
+Unemployed,18-24,Master's,Technology,Delhi,Unknown,30,99500,14-10-2024,0
+Employed,45-54,Master's,Technology,Unknown,High,0,104400,15-10-2024,1
+Unknown,18-24,Ph.D,Health,Urban,High,7,99600,16-10-2024,0
+Employed,25-34,Bachelor's,Health,Urban,Moderate,26,112300,17-10-2024,0
+Employed,18-24,Diploma,Retail,Rural,Moderate,0,77200,18-10-2024,1
+Unknown,55+,Diploma,Finance,Unknown,High,9,9500,19-10-2024,0
+Employed,18-24,Master's,Retail,Rural,Unknown,0,16400,20-10-2024,1
+Employed,35-44,Bachelor's,Unknown,Hyderabad,Medium,0,147800,21-10-2024,0
+Unemployed,55+,Bachelor's,Health,Hyderabad,Unknown,2,77200,22-10-2024,0
+Unemployed,25-34,Ph.D,Finance,Urban,High,26,43900,23-10-2024,0
+Unemployed,25-34,Diploma,Technology,Rural,Medium,0,77200,24-10-2024,1
+Unemployed,18-24,High School,Finance,Bangalore,High,0,123100,25-10-2024,1
+Employed,35-44,Bachelor's,Retail,Mumbai,Low,0,59500,26-10-2024,1
+Employed,18-24,Diploma,Retail,Hyderabad,High,0,77200,27-10-2024,1
+Unemployed,25-34,Bachelor's,Technology,Unknown,High,0,115400,28-10-2024,1
+Unemployed,45-54,Diploma,Unknown,Urban,Moderate,0,13100,29-10-2024,1
+Employed,35-44,Ph.D,Finance,Unknown,Low,5,77200,30-10-2024,0
+Employed,55+,Ph.D,Health,Unknown,Unknown,16,77200,31-10-2024,0
+Employed,18-24,Bachelor's,Retail,Urban,High,28,77200,11-01-2024,0
+Employed,25-34,Bachelor's,Technology,Bangalore,High,0,130800,11-02-2024,1
+Employed,55+,Ph.D,Technology,Suburban,Unknown,0,133400,11-03-2024,1
+Unknown,25-34,Ph.D,Finance,Rural,Unknown,24,100300,11-04-2024,0
+Employed,55+,Bachelor's,Health,Delhi,Low,0,68800,11-05-2024,1
+Employed,55+,Ph.D,Unknown,Urban,High,5,22700,11-06-2024,0
+Employed,18-24,Ph.D,Technology,Unknown,Unknown,2,58400,11-07-2024,0
+Employed,25-34,Ph.D,Education,Mumbai,Low,21,40200,11-08-2024,0
+Employed,18-24,High School,Finance,Bangalore,High,0,77200,11-09-2024,1
+Employed,25-34,Bachelor's,Retail,Bangalore,Low,22,77200,11-10-2024,0
+Unknown,55+,Ph.D,Retail,Bangalore,Low,0,99100,11-11-2024,1
+Employed,25-34,Ph.D,Education,Unknown,Moderate,0,37200,11-12-2024,1
+Employed,35-44,Master's,Health,Hyderabad,High,0,142900,13-11-2024,1
+Unemployed,55+,High School,Technology,Unknown,High,0,20300,14-11-2024,1
+Unknown,18-24,High School,Education,Unknown,Unknown,23,56600,15-11-2024,0
+Unknown,45-54,Ph.D,Unknown,Urban,Unknown,0,117800,16-11-2024,1
+Employed,25-34,Bachelor's,Retail,Hyderabad,High,0,64800,17-11-2024,1
+Unknown,55+,Bachelor's,Health,Unknown,Moderate,0,28000,18-11-2024,0
+Unemployed,45-54,Master's,Education,Urban,Medium,0,77200,19-11-2024,1
+Employed,55+,Bachelor's,Education,Suburban,High,0,94900,20-11-2024,1
+Unemployed,45-54,High School,Health,Hyderabad,High,0,16400,21-11-2024,1
+Unemployed,45-54,Master's,Technology,Urban,High,0,67300,22-11-2024,1
+Employed,35-44,Diploma,Technology,Suburban,Low,0,6300,23-11-2024,1
+Unknown,25-34,Master's,Health,Hyderabad,High,0,77200,24-11-2024,1
+Employed,35-44,Ph.D,Technology,Suburban,High,7,63200,25-11-2024,0
+Unemployed,55+,Master's,Technology,Unknown,Moderate,29,53800,26-11-2024,0
+Unemployed,25-34,High School,Technology,Delhi,Medium,0,106700,27-11-2024,1
+Unemployed,55+,High School,Retail,Bangalore,High,0,77200,28-11-2024,1
+Unknown,25-34,Bachelor's,Finance,Mumbai,Low,0,15500,29-11-2024,1
+Employed,18-24,Master's,Health,Urban,Medium,11,107100,30-11-2024,0
+Employed,18-24,Ph.D,Health,Delhi,Low,18,53800,12-01-2024,0
+Unemployed,35-44,Master's,Technology,Urban,High,21,35200,12-02-2024,0
+Employed,35-44,Diploma,Health,Urban,Low,0,77200,12-03-2024,1
+Unknown,25-34,Bachelor's,Technology,Hyderabad,Unknown,0,46900,12-04-2024,1
+Unemployed,45-54,High School,Technology,Rural,Low,23,149200,12-05-2024,0
+Employed,18-24,Ph.D,Retail,Urban,Low,0,37700,12-06-2024,1
+Employed,45-54,Master's,Unknown,Rural,High,0,121300,12-07-2024,1
+Employed,25-34,Bachelor's,Unknown,Urban,High,6,77200,12-08-2024,0
+Employed,18-24,Ph.D,Retail,Unknown,Moderate,0,95900,12-09-2024,1
+Employed,25-34,Ph.D,Health,Rural,High,0,100300,12-10-2024,1
+Employed,18-24,Bachelor's,Health,Mumbai,Unknown,0,50400,12-11-2024,1
+Employed,35-44,Diploma,Technology,Bangalore,Moderate,0,49900,12-12-2024,1
+Unknown,18-24,Bachelor's,Technology,Urban,Unknown,0,77300,13-12-2024,1
+Employed,25-34,High School,Retail,Urban,Low,0,8300,14-12-2024,1
+Employed,45-54,High School,Retail,Delhi,Moderate,28,112100,15-12-2024,0
+Unemployed,25-34,Master's,Health,Mumbai,High,0,86900,16-12-2024,1
+Unemployed,45-54,High School,Health,Unknown,Medium,26,103800,17-12-2024,0
+Employed,35-44,Ph.D,Health,Suburban,Medium,26,77200,18-12-2024,0
+Unemployed,55+,Master's,Health,Unknown,Medium,9,77200,19-12-2024,0
+Unemployed,25-34,Bachelor's,Health,Urban,Unknown,15,38400,20-12-2024,0
+Unknown,18-24,High School,Education,Unknown,Low,10,82300,21-12-2024,0
+Unemployed,25-34,High School,Unknown,Urban,High,0,77200,22-12-2024,1
+Employed,45-54,Master's,Unknown,Rural,Low,5,117600,23-12-2024,0
+Unemployed,18-24,Master's,Unknown,Suburban,High,0,77200,24-12-2024,1
+Unemployed,35-44,Bachelor's,Technology,Bangalore,Low,0,116700,25-12-2024,1
+Employed,25-34,High School,Unknown,Mumbai,Medium,0,77200,26-12-2024,1
+Unemployed,18-24,Ph.D,Health,Urban,Medium,0,94700,27-12-2024,1
+Employed,18-24,Diploma,Finance,Unknown,Medium,13,96200,28-12-2024,0
+Unemployed,18-24,Bachelor's,Unknown,Urban,Low,16,38800,29-12-2024,0
+Employed,25-34,High School,Finance,Mumbai,High,0,77200,30-12-2024,1
+Employed,18-24,Master's,Health,Hyderabad,High,30,18100,31-12-2024,0
+Unemployed,25-34,Ph.D,Unknown,Mumbai,High,8,128300,01-01-2025,0
+Unemployed,45-54,Ph.D,Unknown,Mumbai,Medium,27,43200,01-02-2025,0
+Unemployed,55+,Bachelor's,Unknown,Mumbai,Moderate,1,43700,01-03-2025,0
+Unemployed,18-24,High School,Health,Unknown,Low,17,115300,01-04-2025,0
+Unemployed,25-34,Diploma,Retail,Bangalore,Low,1,55600,01-05-2025,0
+Unemployed,18-24,Ph.D,Technology,Urban,Moderate,0,105200,01-06-2025,1
+Employed,55+,High School,Technology,Bangalore,High,0,77200,01-07-2025,1
+Unemployed,55+,High School,Education,Unknown,Unknown,19,145700,01-08-2025,0
+Employed,45-54,Bachelor's,Health,Suburban,Low,0,24000,01-09-2025,1
+Unemployed,55+,Master's,Unknown,Bangalore,Medium,17,77200,01-10-2025,0
+Employed,18-24,Bachelor's,Retail,Rural,Unknown,24,145300,01-11-2025,0
+Employed,55+,High School,Health,Suburban,Moderate,0,30300,01-12-2025,1
+Employed,18-24,Master's,Health,Delhi,High,2,32900,13-01-2025,0
+Employed,35-44,High School,Finance,Hyderabad,High,6,52900,14-01-2025,0
+Employed,18-24,Bachelor's,Finance,Unknown,Medium,0,89900,15-01-2025,1
+Employed,35-44,Ph.D,Technology,Suburban,Moderate,0,53900,16-01-2025,1
+Unemployed,55+,Bachelor's,Retail,Mumbai,Unknown,0,126500,17-01-2025,1
+Unknown,25-34,Bachelor's,Finance,Rural,High,0,77200,18-01-2025,1
+Unemployed,18-24,Bachelor's,Retail,Suburban,Low,0,67100,19-01-2025,1
+Unemployed,55+,Bachelor's,Retail,Rural,High,0,143300,20-01-2025,0
+Unknown,35-44,Bachelor's,Retail,Urban,Medium,0,28000,21-01-2025,1
+Unknown,55+,High School,Unknown,Urban,Low,0,88000,22-01-2025,1
+Unemployed,18-24,Ph.D,Retail,Unknown,Medium,0,113700,23-01-2025,1
+Employed,35-44,High School,Technology,Mumbai,High,0,88500,24-01-2025,1
+Employed,55+,High School,Retail,Suburban,High,8,65500,25-01-2025,0
+Employed,55+,Bachelor's,Technology,Urban,High,22,41300,26-01-2025,0
+Unemployed,35-44,Bachelor's,Technology,Suburban,High,0,148100,27-01-2025,1
+Employed,18-24,High School,Technology,Urban,High,27,59900,28-01-2025,0
+Employed,45-54,Bachelor's,Technology,Delhi,High,0,84800,29-01-2025,1
+Unknown,25-34,Bachelor's,Retail,Urban,Unknown,0,47700,30-01-2025,1
+Unemployed,55+,Master's,Technology,Rural,Moderate,11,68800,31-01-2025,0
+Employed,18-24,High School,Retail,Rural,Medium,10,42000,02-01-2025,0
+Unemployed,18-24,Bachelor's,Retail,Delhi,High,0,22600,02-02-2025,1
+Unemployed,45-54,Ph.D,Retail,Urban,High,0,30500,02-03-2025,1
+Employed,25-34,Ph.D,Unknown,Mumbai,High,0,77200,02-04-2025,1
+Employed,18-24,Master's,Finance,Urban,Unknown,30,29800,02-05-2025,0
+Unemployed,55+,High School,Retail,Mumbai,Medium,0,7300,02-06-2025,1
+Employed,18-24,Bachelor's,Unknown,Delhi,Low,1,131600,02-07-2025,0
+Employed,18-24,Ph.D,Technology,Hyderabad,Low,29,44500,02-08-2025,0
+Employed,18-24,Bachelor's,Technology,Mumbai,High,14,43200,02-09-2025,0
+Employed,25-34,Bachelor's,Finance,Suburban,High,0,77200,02-10-2025,1
+Unemployed,35-44,Master's,Retail,Delhi,High,0,77200,02-11-2025,1
+Unemployed,18-24,Bachelor's,Education,Hyderabad,Unknown,0,77200,02-12-2025,1
+Employed,25-34,Bachelor's,Finance,Urban,Low,30,104100,13-02-2025,0
+Unemployed,18-24,Bachelor's,Finance,Delhi,High,0,18100,14-02-2025,1
+Unemployed,55+,Bachelor's,Unknown,Urban,Moderate,0,28200,15-02-2025,1
+Employed,55+,Bachelor's,Health,Hyderabad,Low,18,143100,16-02-2025,0
+Unemployed,25-34,Bachelor's,Health,Delhi,Low,25,77200,17-02-2025,0
+Unemployed,25-34,Bachelor's,Finance,Urban,Moderate,0,30000,18-02-2025,1
+Employed,45-54,Bachelor's,Finance,Unknown,Low,0,114700,19-02-2025,1
+Employed,18-24,Ph.D,Technology,Mumbai,Unknown,20,78000,20-02-2025,0
+Unemployed,55+,High School,Unknown,Hyderabad,Moderate,12,97400,21-02-2025,0
+Unemployed,25-34,Ph.D,Health,Unknown,Low,0,90000,22-02-2025,1
+Employed,18-24,Bachelor's,Finance,Delhi,High,18,71400,23-02-2025,0
+Unknown,45-54,High School,Retail,Hyderabad,Medium,0,59600,24-02-2025,1
+Unemployed,25-34,Bachelor's,Health,Mumbai,Unknown,0,137900,25-02-2025,1
+Employed,25-34,Diploma,Finance,Hyderabad,High,0,85600,26-02-2025,1
+Employed,18-24,Bachelor's,Technology,Bangalore,Low,11,38800,27-02-2025,0
+Employed,18-24,Bachelor's,Health,Delhi,Low,0,84400,28-02-2025,1
+Employed,18-24,High School,Finance,Unknown,Low,0,77200,03-01-2025,1
+Employed,35-44,Bachelor's,Finance,Unknown,Moderate,0,38600,03-02-2025,1
+Unemployed,18-24,Ph.D,Finance,Mumbai,Medium,11,105500,03-03-2025,0
+Unknown,25-34,Diploma,Health,Mumbai,Moderate,0,61600,03-04-2025,1
+Unemployed,55+,Diploma,Technology,Bangalore,Moderate,23,77300,03-05-2025,0
+Employed,25-34,Ph.D,Finance,Urban,Moderate,0,144200,03-06-2025,1
+Unknown,55+,Diploma,Retail,Rural,High,0,39800,03-07-2025,1
+Employed,18-24,Master's,Health,Bangalore,Moderate,0,33200,03-08-2025,1
+Employed,25-34,High School,Health,Delhi,Medium,0,110300,03-09-2025,1
+Unknown,25-34,Bachelor's,Finance,Mumbai,High,28,77200,03-10-2025,0
+Unknown,35-44,Bachelor's,Health,Delhi,Unknown,20,138500,03-11-2025,0
+Unemployed,18-24,Master's,Health,Urban,Low,0,109000,03-12-2025,1
+Employed,45-54,Diploma,Retail,Hyderabad,Low,0,9900,13-03-2025,1
+Employed,45-54,Ph.D,Retail,Mumbai,Low,0,77200,14-03-2025,1
+Unemployed,55+,Bachelor's,Health,Suburban,Unknown,0,75800,15-03-2025,0
+Employed,35-44,Bachelor's,Technology,Hyderabad,High,14,47300,16-03-2025,0
+Unknown,55+,High School,Technology,Urban,High,29,77200,17-03-2025,0
+Employed,45-54,Bachelor's,Finance,Delhi,Unknown,16,142700,18-03-2025,0
+Unknown,18-24,Bachelor's,Health,Suburban,Unknown,0,35800,19-03-2025,1
+Employed,35-44,High School,Retail,Delhi,Low,0,32300,20-03-2025,1
+Unknown,25-34,High School,Technology,Suburban,High,0,51000,21-03-2025,1
+Employed,18-24,Bachelor's,Technology,Urban,High,28,128000,22-03-2025,0
+Employed,25-34,High School,Finance,Urban,High,20,144700,23-03-2025,0
+Employed,18-24,Bachelor's,Technology,Delhi,Moderate,0,89800,24-03-2025,1
+Unemployed,18-24,Master's,Finance,Urban,High,29,106200,25-03-2025,0
+Employed,45-54,Master's,Health,Hyderabad,Moderate,0,106200,26-03-2025,1
+Unemployed,18-24,Bachelor's,Technology,Mumbai,Unknown,0,66900,27-03-2025,1
+Unknown,18-24,High School,Education,Unknown,Unknown,22,81800,28-03-2025,0
+Employed,18-24,Ph.D,Health,Hyderabad,Moderate,0,7500,29-03-2025,1
+Unemployed,25-34,Master's,Retail,Delhi,High,11,86800,30-03-2025,0
+Unemployed,18-24,High School,Health,Urban,Low,0,80800,31-03-2025,1
+Unknown,25-34,Master's,Technology,Mumbai,High,0,144800,04-01-2025,1
+Unemployed,18-24,Bachelor's,Education,Bangalore,Unknown,0,45200,04-02-2025,1
+Employed,45-54,High School,Education,Delhi,Unknown,5,97600,04-03-2025,0
+Employed,55+,Master's,Unknown,Urban,Low,0,29600,04-04-2025,1
+Unknown,55+,Bachelor's,Unknown,Hyderabad,Low,20,88600,04-05-2025,0
+Employed,45-54,High School,Finance,Urban,High,24,37100,04-06-2025,0
+Unknown,25-34,Bachelor's,Health,Rural,Low,0,41800,04-07-2025,1
+Unemployed,18-24,High School,Finance,Urban,Unknown,0,77200,04-08-2025,1
+Unemployed,45-54,Bachelor's,Health,Bangalore,Low,0,77200,04-09-2025,1
+Employed,18-24,Master's,Education,Delhi,Unknown,0,38100,04-10-2025,1
+Employed,25-34,Bachelor's,Finance,Rural,High,0,77200,04-11-2025,1
+Unemployed,25-34,High School,Technology,Delhi,High,29,92200,04-12-2025,0
+Employed,55+,Master's,Education,Delhi,Medium,14,117100,13-04-2025,0
+Unknown,25-34,High School,Health,Suburban,High,0,77200,14-04-2025,1
+Unknown,18-24,Ph.D,Education,Urban,High,0,78600,15-04-2025,1
+Employed,18-24,Ph.D,Unknown,Delhi,Moderate,5,111000,16-04-2025,0
+Unemployed,18-24,Master's,Technology,Unknown,Moderate,0,82600,17-04-2025,1
+Employed,35-44,High School,Retail,Suburban,Moderate,0,139600,18-04-2025,1
+Employed,25-34,Bachelor's,Education,Mumbai,Low,16,87900,19-04-2025,0
+Employed,45-54,Bachelor's,Education,Urban,Unknown,0,24200,20-04-2025,1
+Unknown,55+,Ph.D,Education,Urban,Moderate,0,56100,21-04-2025,1
+Unknown,18-24,High School,Health,Hyderabad,Medium,18,77200,22-04-2025,0
+Unemployed,18-24,Bachelor's,Finance,Hyderabad,Low,24,114400,23-04-2025,0
+Unemployed,55+,Ph.D,Technology,Delhi,High,25,139500,24-04-2025,0
+Employed,18-24,Master's,Finance,Urban,Medium,21,102200,25-04-2025,0
+Unemployed,18-24,Bachelor's,Technology,Mumbai,Medium,0,64500,26-04-2025,1
+Unemployed,55+,Bachelor's,Technology,Urban,Low,0,33300,27-04-2025,1
+Employed,55+,High School,Health,Unknown,Unknown,7,77700,28-04-2025,0
+Unemployed,18-24,Ph.D,Finance,Bangalore,Unknown,10,22200,29-04-2025,0
+Unknown,25-34,Master's,Retail,Unknown,Low,5,77200,30-04-2025,0
+Unemployed,25-34,Master's,Finance,Suburban,Low,0,77200,05-01-2025,1
+Employed,18-24,Bachelor's,Retail,Rural,Moderate,0,77200,05-02-2025,1
+Unknown,18-24,Diploma,Retail,Unknown,Low,0,103800,05-03-2025,1
+Unknown,55+,Bachelor's,Finance,Unknown,High,0,34800,05-04-2025,1
+Unemployed,35-44,Master's,Education,Unknown,High,0,77200,05-05-2025,1
+Employed,18-24,Bachelor's,Finance,Hyderabad,Moderate,14,11900,05-06-2025,0
+Unemployed,18-24,Master's,Finance,Rural,Moderate,0,94800,05-07-2025,1
+Unemployed,25-34,High School,Retail,Suburban,Moderate,20,113500,05-08-2025,0
+Employed,25-34,Bachelor's,Health,Suburban,Low,0,43900,05-09-2025,1
+Unemployed,18-24,Bachelor's,Technology,Mumbai,Low,6,25900,05-10-2025,0
+Unemployed,25-34,Bachelor's,Health,Unknown,Unknown,28,110600,05-11-2025,0
+Unemployed,18-24,Master's,Finance,Suburban,Low,19,121400,05-12-2025,0
+Unemployed,25-34,Ph.D,Education,Mumbai,Low,20,145700,13-05-2025,0
+Employed,18-24,Ph.D,Education,Urban,Medium,0,77200,14-05-2025,1
+Unemployed,18-24,Master's,Finance,Urban,Low,1,105700,15-05-2025,0
+Unemployed,25-34,Ph.D,Education,Unknown,Low,8,42200,16-05-2025,0
+Unknown,18-24,Ph.D,Education,Delhi,Moderate,0,88300,17-05-2025,1
+Unemployed,25-34,Diploma,Health,Bangalore,Moderate,7,68600,18-05-2025,0
+Employed,25-34,High School,Retail,Suburban,Unknown,15,53800,19-05-2025,0
+Employed,55+,Diploma,Health,Delhi,High,0,102000,20-05-2025,1
+Unemployed,55+,Bachelor's,Health,Hyderabad,Low,29,37800,21-05-2025,0
+Unknown,35-44,High School,Finance,Rural,Low,0,77200,22-05-2025,1
+Employed,18-24,Bachelor's,Finance,Suburban,High,22,120200,23-05-2025,0
+Employed,45-54,Bachelor's,Finance,Delhi,Low,0,28600,24-05-2025,1
+Unemployed,35-44,High School,Finance,Mumbai,Low,0,105900,25-05-2025,1
+Unemployed,18-24,Ph.D,Finance,Delhi,Low,5,91400,26-05-2025,0
+Employed,55+,Bachelor's,Education,Unknown,Unknown,3,80800,27-05-2025,0
+Unknown,55+,Bachelor's,Health,Delhi,Low,0,43200,28-05-2025,1
+Employed,35-44,Bachelor's,Retail,Suburban,Low,4,77600,29-05-2025,0
+Employed,25-34,High School,Finance,Bangalore,High,0,94100,30-05-2025,1
+Employed,25-34,High School,Health,Delhi,High,0,6400,31-05-2025,1
+Unemployed,25-34,Bachelor's,Unknown,Urban,High,0,46400,06-01-2025,1
+Unemployed,25-34,Ph.D,Technology,Rural,Low,4,145700,06-02-2025,0
+Unemployed,45-54,Bachelor's,Health,Delhi,Low,0,56000,06-03-2025,1
+Employed,45-54,High School,Unknown,Mumbai,Medium,0,73500,06-04-2025,1
+Unemployed,35-44,Master's,Finance,Urban,Low,26,108400,06-05-2025,0
+Employed,25-34,Bachelor's,Unknown,Urban,Moderate,7,79300,06-06-2025,0
+Unemployed,45-54,Bachelor's,Unknown,Unknown,Medium,0,35900,06-07-2025,1
+Employed,18-24,Bachelor's,Health,Rural,Unknown,0,77200,06-08-2025,1
+Employed,18-24,Bachelor's,Health,Urban,Medium,0,69700,06-09-2025,1
+Unemployed,18-24,High School,Finance,Suburban,Low,10,24700,06-10-2025,0
+Unemployed,18-24,Ph.D,Technology,Rural,High,0,9700,06-11-2025,1
+Employed,35-44,Bachelor's,Health,Bangalore,Unknown,0,77200,06-12-2025,1
+Employed,35-44,High School,Retail,Hyderabad,High,0,77200,13-06-2025,1
+Unemployed,55+,Master's,Retail,Bangalore,High,0,117800,14-06-2025,1
+Unknown,45-54,Master's,Technology,Urban,Moderate,0,145700,15-06-2025,1
+Unemployed,55+,Master's,Health,Suburban,Low,20,25000,16-06-2025,0
+Unemployed,45-54,Master's,Finance,Bangalore,Moderate,8,43400,17-06-2025,0
+Unemployed,25-34,Diploma,Retail,Mumbai,Low,0,121600,18-06-2025,1
+Employed,25-34,Diploma,Health,Unknown,Medium,0,82400,19-06-2025,1
+Employed,25-34,Bachelor's,Finance,Urban,Low,0,16200,20-06-2025,1
+Employed,45-54,Bachelor's,Finance,Suburban,Unknown,26,77200,21-06-2025,0
+Unemployed,18-24,Bachelor's,Finance,Suburban,Unknown,19,71300,22-06-2025,0
+Unemployed,55+,Master's,Retail,Suburban,Low,0,87600,23-06-2025,1
+Employed,18-24,Ph.D,Finance,Bangalore,Low,0,122900,24-06-2025,1
+Unemployed,45-54,Ph.D,Health,Unknown,High,0,102100,25-06-2025,1
+Unknown,45-54,Bachelor's,Finance,Bangalore,Medium,13,77200,26-06-2025,0
+Employed,25-34,Ph.D,Finance,Rural,Moderate,0,77200,27-06-2025,1
+Employed,55+,High School,Unknown,Urban,Unknown,0,107900,28-06-2025,1
+Unemployed,25-34,Master's,Retail,Unknown,Unknown,0,25100,29-06-2025,1
+Employed,25-34,Bachelor's,Health,Bangalore,Moderate,0,77200,30-06-2025,1
+Unemployed,18-24,Master's,Finance,Hyderabad,Low,0,43700,07-01-2025,1
+Unknown,25-34,Diploma,Technology,Urban,Low,0,70600,07-02-2025,1
+Unknown,35-44,Diploma,Health,Urban,Medium,0,137900,07-03-2025,1
+Employed,25-34,Diploma,Finance,Bangalore,High,21,39700,07-04-2025,0
+Unemployed,55+,Diploma,Health,Hyderabad,Low,0,22900,07-05-2025,1
+Employed,18-24,Master's,Finance,Rural,High,0,6400,07-06-2025,1
+Employed,35-44,Ph.D,Retail,Suburban,High,0,60700,07-07-2025,1
+Employed,45-54,Master's,Finance,Urban,Unknown,0,77200,07-08-2025,1
+Unknown,55+,Bachelor's,Education,Unknown,High,0,77200,07-09-2025,1
+Employed,45-54,Ph.D,Health,Delhi,Medium,10,146200,07-10-2025,0
+Unemployed,18-24,Bachelor's,Retail,Mumbai,High,9,77200,07-11-2025,0
+Employed,25-34,High School,Retail,Urban,Medium,21,28100,07-12-2025,0
+Unemployed,55+,Bachelor's,Finance,Hyderabad,Moderate,0,142800,13-07-2025,1
+Employed,25-34,Bachelor's,Retail,Unknown,Medium,0,107400,14-07-2025,1
+Employed,45-54,Bachelor's,Finance,Delhi,Unknown,9,52600,15-07-2025,0
+Employed,45-54,Bachelor's,Finance,Mumbai,Moderate,12,32900,16-07-2025,0
+Employed,55+,Master's,Unknown,Hyderabad,Low,0,77200,17-07-2025,1
+Unemployed,25-34,High School,Technology,Mumbai,Low,0,77200,18-07-2025,1
+Unemployed,35-44,Bachelor's,Education,Urban,Moderate,20,78600,19-07-2025,0
+Unemployed,55+,Bachelor's,Retail,Delhi,High,27,47600,20-07-2025,0
+Employed,35-44,Ph.D,Technology,Suburban,Unknown,0,56200,21-07-2025,1
+Employed,35-44,Bachelor's,Retail,Suburban,High,0,56700,22-07-2025,1
+Unemployed,25-34,Ph.D,Retail,Rural,Low,0,18300,23-07-2025,1
+Unemployed,35-44,Bachelor's,Retail,Unknown,High,0,124400,24-07-2025,1
+Unknown,35-44,Ph.D,Finance,Urban,Unknown,2,41900,25-07-2025,0
+Unemployed,18-24,Ph.D,Health,Delhi,High,7,26100,26-07-2025,0
+Unemployed,35-44,Ph.D,Retail,Bangalore,Medium,0,41800,27-07-2025,1
+Employed,35-44,Diploma,Unknown,Rural,High,0,141200,28-07-2025,1
+Employed,25-34,High School,Unknown,Delhi,Low,0,132100,29-07-2025,1
+Employed,45-54,Ph.D,Finance,Hyderabad,Low,26,110600,30-07-2025,0
+Unemployed,18-24,Bachelor's,Retail,Bangalore,Unknown,0,94400,31-07-2025,1
+Unemployed,18-24,Bachelor's,Health,Urban,Medium,30,81600,08-01-2025,0
+Employed,18-24,Bachelor's,Finance,Mumbai,High,8,115800,08-02-2025,0
+Employed,25-34,Bachelor's,Health,Delhi,Moderate,0,125000,08-03-2025,1
+Employed,55+,Master's,Health,Hyderabad,Low,0,145400,08-04-2025,1
+Employed,18-24,High School,Health,Bangalore,Low,5,108300,08-05-2025,0
+Unemployed,25-34,High School,Technology,Mumbai,Low,30,64500,08-06-2025,0
+Unemployed,18-24,Ph.D,Retail,Urban,Low,17,71300,08-07-2025,0
+Unemployed,55+,Ph.D,Technology,Urban,High,0,69400,08-08-2025,1
+Employed,35-44,Master's,Finance,Hyderabad,Medium,0,92500,08-09-2025,1
+Unemployed,18-24,High School,Finance,Suburban,Unknown,6,135000,08-10-2025,0
+Employed,35-44,High School,Unknown,Urban,High,0,36300,08-11-2025,1
+Employed,18-24,Master's,Health,Mumbai,Medium,23,98700,08-12-2025,0
+Employed,45-54,High School,Finance,Rural,Moderate,0,67400,13-08-2025,1
+Unknown,25-34,Ph.D,Technology,Delhi,Low,20,115700,14-08-2025,0
+Unemployed,18-24,Diploma,Retail,Mumbai,Low,17,12400,15-08-2025,0
+Unemployed,18-24,Bachelor's,Unknown,Mumbai,High,0,77200,16-08-2025,1
+Employed,55+,Master's,Retail,Suburban,Unknown,0,77200,17-08-2025,1
+Unknown,18-24,High School,Retail,Urban,High,1,90000,18-08-2025,0
+Unemployed,25-34,Master's,Unknown,Suburban,Medium,21,60800,19-08-2025,0
+Unemployed,18-24,Master's,Finance,Bangalore,Unknown,0,55300,20-08-2025,1
+Unemployed,25-34,Bachelor's,Health,Unknown,Moderate,6,18000,21-08-2025,0
+Unemployed,25-34,Ph.D,Health,Urban,High,2,13100,22-08-2025,0
+Unemployed,25-34,Bachelor's,Health,Urban,Low,0,114700,23-08-2025,1
+Employed,18-24,Ph.D,Education,Hyderabad,Medium,0,57300,24-08-2025,1
+Unemployed,25-34,Master's,Unknown,Rural,Low,0,122000,25-08-2025,1
+Employed,18-24,Diploma,Retail,Suburban,High,0,7900,26-08-2025,1
+Unknown,18-24,Diploma,Health,Unknown,Low,0,77200,27-08-2025,0
+Unemployed,25-34,Ph.D,Health,Rural,Low,20,118600,28-08-2025,0
+Unemployed,55+,High School,Health,Urban,Low,9,77200,29-08-2025,0
+Unemployed,25-34,Bachelor's,Finance,Mumbai,Low,0,72200,30-08-2025,1
+Unemployed,25-34,Bachelor's,Education,Mumbai,Unknown,26,35500,31-08-2025,0
+Unemployed,18-24,Ph.D,Health,Urban,High,0,129300,09-01-2025,1
+Employed,55+,Diploma,Retail,Delhi,Moderate,0,126500,09-02-2025,1
+Employed,25-34,Master's,Health,Rural,Low,0,36900,09-03-2025,1
+Employed,35-44,Bachelor's,Retail,Unknown,Low,2,77200,09-04-2025,0
+Unemployed,18-24,Bachelor's,Health,Urban,Unknown,0,47100,09-05-2025,1
+Unknown,45-54,Master's,Technology,Urban,Medium,0,77200,09-06-2025,1
+Unknown,18-24,Ph.D,Technology,Delhi,High,2,10800,09-07-2025,0
+Unemployed,18-24,High School,Technology,Mumbai,Medium,10,89900,09-08-2025,0
+Employed,18-24,Bachelor's,Education,Hyderabad,High,0,147900,09-09-2025,1
+Unemployed,18-24,Master's,Finance,Suburban,Moderate,19,77200,09-10-2025,0
+Unemployed,45-54,Ph.D,Technology,Delhi,High,9,32300,09-11-2025,0
+Employed,55+,Ph.D,Education,Urban,High,0,66800,09-12-2025,1
+Unemployed,25-34,Diploma,Retail,Rural,Low,28,70600,13-09-2025,0
+Unemployed,35-44,High School,Education,Delhi,Unknown,13,138600,14-09-2025,0
+Employed,35-44,Ph.D,Retail,Bangalore,High,0,51800,15-09-2025,1
+Employed,25-34,Master's,Health,Bangalore,Moderate,0,119000,16-09-2025,1
+Employed,18-24,High School,Health,Urban,Low,0,8100,17-09-2025,1
+Unknown,18-24,Ph.D,Health,Mumbai,Medium,5,112300,18-09-2025,0
+Employed,18-24,High School,Retail,Rural,Unknown,14,33700,19-09-2025,0
+Unknown,18-24,Ph.D,Education,Unknown,Low,0,67300,20-09-2025,1
+Unemployed,55+,Master's,Retail,Unknown,Medium,11,107800,21-09-2025,0
+Unemployed,25-34,Bachelor's,Education,Rural,Low,25,137200,22-09-2025,0
+Unemployed,25-34,Bachelor's,Finance,Bangalore,Medium,10,148600,23-09-2025,0
+Employed,18-24,Diploma,Health,Suburban,Unknown,25,88500,24-09-2025,0
+Employed,18-24,Ph.D,Finance,Mumbai,Medium,0,133700,25-09-2025,0
+Unemployed,55+,Ph.D,Education,Rural,Medium,0,112100,26-09-2025,1
+Unemployed,45-54,Diploma,Finance,Suburban,High,0,115500,27-09-2025,1
+Employed,18-24,Ph.D,Technology,Urban,Low,30,122500,28-09-2025,0
+Unemployed,18-24,High School,Education,Suburban,High,0,77200,29-09-2025,1
+Unemployed,18-24,Master's,Retail,Urban,High,7,77200,30-09-2025,0
+Employed,18-24,High School,Finance,Bangalore,Unknown,0,137700,10-01-2025,1
+Employed,18-24,Bachelor's,Education,Urban,Low,0,23600,10-02-2025,1
+Unemployed,18-24,High School,Retail,Urban,High,0,114600,10-03-2025,1
+Unemployed,25-34,Bachelor's,Health,Hyderabad,Medium,0,145500,10-04-2025,1
+Unemployed,18-24,High School,Finance,Suburban,Low,0,65700,10-05-2025,1
+Employed,25-34,Master's,Education,Delhi,Medium,0,77200,10-06-2025,1
+Employed,18-24,Bachelor's,Retail,Suburban,High,0,123700,10-07-2025,1
+Unemployed,45-54,High School,Retail,Suburban,Unknown,25,140300,10-08-2025,0
+Employed,18-24,Bachelor's,Health,Suburban,Unknown,0,42400,10-09-2025,1
+Unemployed,25-34,Bachelor's,Unknown,Rural,Low,0,77200,10-10-2025,1
+Employed,35-44,Ph.D,Technology,Unknown,Medium,0,141100,10-11-2025,1
+Employed,25-34,Diploma,Education,Bangalore,Unknown,17,43000,10-12-2025,0
+Unemployed,18-24,Bachelor's,Unknown,Bangalore,High,0,77200,13-10-2025,1
+Unemployed,18-24,Master's,Finance,Rural,High,0,44500,14-10-2025,1
+Unemployed,25-34,Ph.D,Health,Urban,High,0,107300,15-10-2025,1
+Unemployed,25-34,Diploma,Finance,Urban,Low,0,110800,16-10-2025,1
+Unknown,25-34,Master's,Finance,Mumbai,Moderate,0,70000,17-10-2025,1
+Employed,25-34,Bachelor's,Health,Delhi,Moderate,0,132300,18-10-2025,1
+Unknown,55+,Master's,Education,Rural,High,15,109400,19-10-2025,0
+Employed,25-34,High School,Finance,Delhi,Moderate,16,122400,20-10-2025,0
+Unknown,45-54,Bachelor's,Unknown,Hyderabad,Low,0,90400,21-10-2025,1
+Unknown,25-34,Bachelor's,Unknown,Mumbai,High,22,142400,22-10-2025,0
+Unemployed,18-24,Bachelor's,Health,Delhi,Low,24,148100,23-10-2025,0
+Unemployed,35-44,Ph.D,Unknown,Rural,High,26,12500,24-10-2025,0
+Unemployed,25-34,Master's,Health,Delhi,Moderate,8,16300,25-10-2025,0
+Unemployed,45-54,Master's,Health,Suburban,Low,0,77200,26-10-2025,1
+Employed,55+,Bachelor's,Retail,Mumbai,High,0,46400,27-10-2025,1
+Unemployed,55+,Diploma,Health,Suburban,High,24,59800,28-10-2025,0
+Unemployed,45-54,Ph.D,Finance,Rural,Unknown,0,77200,29-10-2025,1
+Unemployed,45-54,Diploma,Retail,Delhi,Low,0,58600,30-10-2025,1
+Unemployed,35-44,Bachelor's,Finance,Bangalore,Unknown,0,142000,31-10-2025,1
+Unemployed,45-54,Ph.D,Technology,Unknown,High,0,58300,11-01-2025,1
+Employed,55+,Ph.D,Retail,Urban,Moderate,0,126700,11-02-2025,1
+Unknown,35-44,Ph.D,Unknown,Bangalore,Unknown,1,85500,11-03-2025,0
+Unemployed,45-54,Master's,Health,Hyderabad,Low,23,116900,11-04-2025,0
+Unknown,25-34,High School,Unknown,Urban,Medium,28,115300,11-05-2025,0
+Employed,45-54,High School,Health,Suburban,Moderate,0,10300,11-06-2025,1
+Employed,18-24,High School,Retail,Bangalore,Unknown,0,55500,11-07-2025,1
+Unknown,55+,Bachelor's,Retail,Bangalore,Low,26,105500,11-08-2025,0
+Employed,35-44,Ph.D,Unknown,Urban,High,19,77200,11-09-2025,0
+Unemployed,45-54,Bachelor's,Retail,Unknown,Low,0,77200,11-10-2025,1
+Unknown,25-34,High School,Health,Suburban,High,13,120700,11-11-2025,0
+Unknown,18-24,Diploma,Retail,Bangalore,Moderate,2,28100,11-12-2025,0
+Employed,18-24,Master's,Technology,Urban,High,8,105800,13-11-2025,0
+Unemployed,45-54,High School,Health,Urban,Low,6,63900,14-11-2025,0
+Employed,25-34,Master's,Retail,Urban,Low,3,77200,15-11-2025,0
+Unknown,25-34,Bachelor's,Technology,Delhi,Moderate,20,37300,16-11-2025,0
+Unemployed,55+,Master's,Health,Mumbai,Low,25,77200,17-11-2025,0
+Unemployed,25-34,Bachelor's,Technology,Hyderabad,High,4,103700,18-11-2025,0
+Employed,18-24,Ph.D,Retail,Bangalore,High,0,89400,19-11-2025,1
+Unemployed,55+,Master's,Health,Urban,Low,21,102000,20-11-2025,0
+Unemployed,18-24,High School,Retail,Urban,Medium,3,5500,21-11-2025,0
+Employed,35-44,Diploma,Technology,Rural,Low,0,28100,22-11-2025,1
+Unemployed,35-44,Master's,Retail,Unknown,High,0,132100,23-11-2025,1
+Unemployed,45-54,Bachelor's,Finance,Urban,Unknown,0,58300,24-11-2025,1
+Employed,18-24,Master's,Health,Urban,High,0,88600,25-11-2025,1
+Unemployed,18-24,Master's,Retail,Urban,Moderate,5,77200,26-11-2025,0
+Unemployed,18-24,Master's,Health,Urban,Medium,0,61700,27-11-2025,1
+Employed,25-34,Bachelor's,Retail,Bangalore,Low,26,91000,28-11-2025,0
+Unemployed,18-24,Master's,Technology,Urban,Unknown,0,133500,29-11-2025,1
+Employed,55+,Diploma,Health,Suburban,High,0,137300,30-11-2025,1
+Unknown,35-44,Ph.D,Retail,Rural,Low,0,31300,12-01-2025,1
+Employed,18-24,Bachelor's,Health,Urban,High,0,5100,12-02-2025,1
+Unemployed,35-44,Diploma,Retail,Hyderabad,High,29,121700,12-03-2025,0
+Employed,18-24,Bachelor's,Education,Mumbai,Low,0,53800,12-04-2025,1
+Unemployed,18-24,Bachelor's,Finance,Suburban,High,16,17700,12-05-2025,0
+Employed,25-34,High School,Technology,Urban,Moderate,29,77200,12-06-2025,0
+Unknown,18-24,Bachelor's,Unknown,Mumbai,Medium,0,7800,12-07-2025,1
+Unknown,35-44,High School,Health,Rural,Low,0,125500,12-08-2025,1
+Unknown,25-34,Master's,Retail,Mumbai,Moderate,19,29900,12-09-2025,0
+Employed,18-24,Diploma,Finance,Urban,High,0,77200,12-10-2025,1
+Unknown,45-54,Diploma,Retail,Suburban,Medium,0,77200,12-11-2025,1
+Unknown,55+,Bachelor's,Health,Bangalore,High,0,62500,12-12-2025,1
+Unemployed,45-54,Master's,Finance,Rural,Low,0,109900,13-12-2025,1
+Employed,18-24,Master's,Finance,Bangalore,Low,29,37800,14-12-2025,0
+Unemployed,18-24,Master's,Retail,Urban,High,3,53400,15-12-2025,0
+Unemployed,25-34,High School,Retail,Urban,Medium,25,100600,16-12-2025,0
+Unknown,45-54,Bachelor's,Technology,Hyderabad,Medium,0,94600,17-12-2025,1
+Unknown,18-24,Ph.D,Unknown,Rural,Low,0,32500,18-12-2025,1
+Unemployed,25-34,Ph.D,Technology,Unknown,High,11,77200,19-12-2025,0
+Unemployed,35-44,Diploma,Finance,Bangalore,Medium,2,34200,20-12-2025,0
+Unknown,18-24,Ph.D,Finance,Mumbai,Medium,0,7300,21-12-2025,1
+Unemployed,18-24,Ph.D,Retail,Unknown,Moderate,0,130700,22-12-2025,1
+Employed,35-44,Master's,Health,Mumbai,Medium,0,66100,23-12-2025,1
+Unknown,55+,High School,Technology,Bangalore,Low,0,48500,24-12-2025,1
+Employed,55+,High School,Health,Urban,Medium,0,127100,25-12-2025,1
+Employed,18-24,Ph.D,Retail,Bangalore,Medium,9,46700,26-12-2025,0
+Unemployed,25-34,High School,Technology,Rural,Unknown,0,24400,27-12-2025,1
+Unemployed,18-24,Master's,Health,Unknown,Low,27,29800,28-12-2025,0
+Unemployed,45-54,Master's,Technology,Urban,Low,18,41900,29-12-2025,0
+Employed,25-34,Bachelor's,Technology,Rural,High,20,8800,30-12-2025,0
+Employed,25-34,Master's,Technology,Hyderabad,Low,0,77200,31-12-2025,1
+Unemployed,45-54,Master's,Retail,Suburban,Low,11,39400,01-01-2026,0
+Unknown,25-34,High School,Finance,Suburban,Low,0,121700,01-02-2026,1
+Unemployed,25-34,Bachelor's,Technology,Suburban,Low,28,77200,01-03-2026,0
+Unemployed,25-34,Bachelor's,Health,Mumbai,Low,23,128500,01-04-2026,0
+Employed,25-34,Ph.D,Finance,Rural,Low,22,48400,01-05-2026,0
+Unemployed,18-24,Diploma,Retail,Urban,High,23,83500,01-06-2026,0
+Unemployed,55+,Bachelor's,Retail,Bangalore,Low,0,98800,01-07-2026,1
+Employed,45-54,Master's,Retail,Delhi,Low,0,34300,01-08-2026,1
+Unemployed,25-34,High School,Finance,Bangalore,High,0,118100,01-09-2026,1
+Unknown,18-24,Bachelor's,Technology,Bangalore,Low,23,77200,01-10-2026,0
+Unknown,55+,Ph.D,Finance,Rural,Moderate,16,77200,01-11-2026,0
+Employed,25-34,Ph.D,Technology,Suburban,Moderate,0,48400,01-12-2026,1
+Unemployed,45-54,High School,Retail,Unknown,Moderate,0,96000,13-01-2026,1
+Employed,25-34,Master's,Retail,Urban,Unknown,0,79900,14-01-2026,1
+Employed,25-34,Master's,Finance,Urban,High,13,14500,15-01-2026,0
+Employed,25-34,Diploma,Finance,Mumbai,Medium,16,31900,16-01-2026,0
+Unknown,25-34,Ph.D,Retail,Urban,High,2,59500,17-01-2026,0
+Unknown,35-44,High School,Technology,Urban,High,15,77200,18-01-2026,0
+Unemployed,25-34,Master's,Retail,Hyderabad,Low,0,14100,19-01-2026,1
+Unemployed,35-44,Bachelor's,Technology,Urban,Low,23,7600,20-01-2026,0
+Unemployed,18-24,Diploma,Health,Rural,Medium,13,57500,21-01-2026,0
+Unknown,25-34,Bachelor's,Finance,Delhi,Medium,0,36900,22-01-2026,1
+Employed,18-24,Ph.D,Health,Hyderabad,Low,0,130100,23-01-2026,1
+Unemployed,18-24,Master's,Technology,Suburban,High,0,45200,24-01-2026,1
+Unemployed,25-34,Ph.D,Unknown,Mumbai,Low,16,93400,25-01-2026,0
+Unemployed,35-44,Diploma,Finance,Rural,High,0,149900,26-01-2026,1
+Employed,35-44,High School,Retail,Delhi,High,0,47800,27-01-2026,1
+Unemployed,18-24,High School,Finance,Mumbai,Low,0,76800,28-01-2026,1
+Employed,18-24,Ph.D,Finance,Hyderabad,Unknown,21,63800,29-01-2026,0
+Employed,25-34,Master's,Finance,Mumbai,Unknown,0,121900,30-01-2026,1
+Employed,45-54,Master's,Technology,Mumbai,High,19,75900,31-01-2026,0
+Unemployed,18-24,Bachelor's,Retail,Hyderabad,Medium,22,82600,02-01-2026,0
+Employed,45-54,Bachelor's,Technology,Bangalore,Moderate,26,69200,02-02-2026,0
+Unemployed,25-34,Ph.D,Health,Hyderabad,High,0,128300,02-03-2026,1
+Unemployed,18-24,Ph.D,Health,Mumbai,Low,0,148400,02-04-2026,1
+Unemployed,18-24,Diploma,Unknown,Urban,Low,0,146500,02-05-2026,1
+Unemployed,25-34,High School,Health,Unknown,Moderate,0,77200,02-06-2026,1
+Unemployed,45-54,High School,Health,Hyderabad,Unknown,0,77200,02-07-2026,1
+Employed,25-34,High School,Retail,Rural,High,30,78100,02-08-2026,0
+Unemployed,55+,Diploma,Health,Bangalore,Low,22,36800,02-09-2026,0
+Employed,25-34,Ph.D,Technology,Delhi,High,29,84500,02-10-2026,0
+Employed,25-34,Ph.D,Health,Urban,High,0,100900,02-11-2026,1
+Unemployed,18-24,High School,Health,Mumbai,Medium,0,77200,02-12-2026,1
+Unemployed,35-44,Bachelor's,Technology,Urban,Medium,0,13300,13-02-2026,1
+Employed,18-24,Master's,Finance,Rural,Low,11,65100,14-02-2026,0
+Unemployed,25-34,Master's,Finance,Hyderabad,Low,0,139900,15-02-2026,1
+Employed,25-34,Master's,Health,Urban,Unknown,27,137500,16-02-2026,0
+Unemployed,18-24,Bachelor's,Technology,Hyderabad,High,0,79400,17-02-2026,1
+Unemployed,35-44,Ph.D,Health,Unknown,Moderate,3,77200,18-02-2026,0
+Unknown,18-24,Bachelor's,Finance,Urban,Medium,12,77200,19-02-2026,0
+Unemployed,35-44,Bachelor's,Education,Mumbai,Low,0,86900,20-02-2026,1
+Unemployed,18-24,Bachelor's,Health,Delhi,Low,0,21700,21-02-2026,1
+Employed,55+,Master's,Health,Rural,Medium,0,77200,22-02-2026,1
+Unknown,45-54,Master's,Retail,Bangalore,Moderate,0,77200,23-02-2026,1
+Unemployed,18-24,Ph.D,Unknown,Bangalore,Medium,0,79200,24-02-2026,0
+Employed,18-24,Ph.D,Technology,Hyderabad,Low,0,62700,25-02-2026,1
+Unemployed,45-54,Bachelor's,Technology,Urban,High,0,141400,26-02-2026,1
+Employed,25-34,Bachelor's,Unknown,Suburban,Unknown,0,77200,27-02-2026,1
+Unemployed,55+,Bachelor's,Education,Hyderabad,Low,22,44000,28-02-2026,0
+Unemployed,55+,Bachelor's,Technology,Rural,High,0,77200,03-01-2026,1
+Unemployed,18-24,Master's,Technology,Unknown,Low,0,80400,03-02-2026,0
+Unemployed,55+,Bachelor's,Finance,Bangalore,Unknown,0,106300,03-03-2026,1
+Employed,18-24,Bachelor's,Retail,Delhi,Medium,0,120600,03-04-2026,1
+Employed,25-34,Bachelor's,Technology,Suburban,Medium,26,38900,03-05-2026,0
+Employed,45-54,Bachelor's,Technology,Bangalore,High,0,77200,03-06-2026,1
+Unemployed,55+,Bachelor's,Retail,Urban,High,16,53200,03-07-2026,0
+Employed,18-24,Diploma,Retail,Delhi,Unknown,0,22300,03-08-2026,1
+Employed,18-24,Master's,Education,Urban,High,0,76500,03-09-2026,1
+Unemployed,35-44,Bachelor's,Finance,Suburban,Moderate,27,65100,03-10-2026,0
+Unemployed,18-24,Master's,Education,Mumbai,High,24,107300,03-11-2026,0
+Unemployed,18-24,Ph.D,Technology,Urban,Medium,5,122000,03-12-2026,0
+Unemployed,35-44,Master's,Health,Bangalore,Medium,0,60800,13-03-2026,1
+Employed,35-44,Ph.D,Education,Mumbai,Low,19,77200,14-03-2026,0
+Employed,35-44,Master's,Retail,Urban,High,0,77200,15-03-2026,1
+Employed,25-34,Master's,Unknown,Mumbai,High,0,63800,16-03-2026,1
+Unemployed,18-24,Bachelor's,Health,Suburban,High,0,148400,17-03-2026,1
+Employed,45-54,Diploma,Education,Urban,High,15,98600,18-03-2026,0
+Unemployed,18-24,Ph.D,Health,Urban,High,1,99000,19-03-2026,0
+Employed,45-54,Bachelor's,Health,Rural,Moderate,0,77200,20-03-2026,1
+Employed,25-34,Bachelor's,Technology,Urban,Unknown,0,69100,21-03-2026,1
+Unknown,18-24,Bachelor's,Finance,Hyderabad,Medium,0,41300,22-03-2026,1
+Employed,25-34,High School,Health,Delhi,High,0,7900,23-03-2026,1
+Unemployed,55+,Master's,Health,Delhi,High,0,34400,24-03-2026,1
+Unemployed,55+,Master's,Health,Rural,High,17,73200,25-03-2026,0
+Employed,45-54,Master's,Technology,Delhi,High,0,107100,26-03-2026,1
+Unemployed,25-34,Master's,Technology,Urban,Low,0,11500,27-03-2026,1
+Unemployed,18-24,Ph.D,Technology,Hyderabad,Low,0,77200,28-03-2026,1
+Unknown,25-34,Diploma,Health,Suburban,High,0,93800,29-03-2026,1
+Unemployed,18-24,Diploma,Unknown,Unknown,Moderate,6,122100,30-03-2026,0
+Employed,25-34,Master's,Retail,Suburban,Low,0,33400,31-03-2026,1
+Unemployed,55+,Ph.D,Technology,Delhi,High,18,42700,04-01-2026,0
+Unknown,25-34,Ph.D,Retail,Urban,Low,23,149100,04-02-2026,0
+Unknown,45-54,High School,Education,Rural,Low,0,132300,04-03-2026,1
+Unemployed,18-24,Bachelor's,Unknown,Urban,High,0,77200,04-04-2026,1
+Unemployed,25-34,Ph.D,Finance,Hyderabad,Moderate,12,77200,04-05-2026,0
+Employed,18-24,Ph.D,Finance,Unknown,Low,0,18700,04-06-2026,1
+Employed,18-24,Bachelor's,Technology,Rural,Medium,0,127200,04-07-2026,1
+Employed,55+,Ph.D,Technology,Suburban,Low,30,129400,04-08-2026,0
+Unemployed,18-24,High School,Unknown,Bangalore,Low,16,72300,04-09-2026,0
+Employed,25-34,Bachelor's,Retail,Bangalore,Unknown,0,34400,04-10-2026,1
+Employed,18-24,High School,Retail,Mumbai,High,0,77200,04-11-2026,1
+Employed,55+,Ph.D,Finance,Mumbai,Moderate,14,40600,04-12-2026,0
+Employed,18-24,Bachelor's,Technology,Delhi,High,2,147900,13-04-2026,0
+Unemployed,18-24,High School,Education,Rural,Moderate,0,77800,14-04-2026,1
+Unemployed,35-44,Ph.D,Health,Rural,Low,5,43100,15-04-2026,0
+Employed,18-24,Ph.D,Retail,Hyderabad,Moderate,1,77200,16-04-2026,0
+Unknown,25-34,Master's,Technology,Unknown,Low,28,109600,17-04-2026,0
+Employed,18-24,Diploma,Unknown,Rural,Low,23,61700,18-04-2026,0
+Employed,35-44,Master's,Retail,Bangalore,Moderate,0,77200,19-04-2026,1
+Employed,18-24,Master's,Unknown,Urban,Moderate,9,148500,20-04-2026,0
+Employed,18-24,Master's,Technology,Bangalore,Moderate,20,54400,21-04-2026,0
+Unknown,35-44,Master's,Unknown,Delhi,Low,0,81000,22-04-2026,1
+Employed,18-24,Bachelor's,Retail,Delhi,Low,0,78300,23-04-2026,1
+Employed,35-44,High School,Finance,Rural,High,7,137000,24-04-2026,0
+Unemployed,45-54,Diploma,Health,Suburban,Moderate,14,144900,25-04-2026,0
+Employed,35-44,Ph.D,Technology,Suburban,Moderate,30,149800,26-04-2026,0
+Employed,55+,Bachelor's,Retail,Bangalore,Moderate,0,81300,27-04-2026,1
+Employed,25-34,Ph.D,Health,Mumbai,Medium,0,77200,28-04-2026,1
+Employed,18-24,Ph.D,Retail,Mumbai,High,0,134900,29-04-2026,1
+Employed,35-44,Master's,Health,Rural,High,0,100000,30-04-2026,1
+Unknown,18-24,Ph.D,Finance,Urban,High,0,18100,05-01-2026,1
+Unknown,55+,Ph.D,Technology,Urban,Medium,16,110600,05-02-2026,0
+Unknown,25-34,Ph.D,Retail,Urban,Low,22,148400,05-03-2026,0
+Employed,55+,High School,Technology,Urban,High,0,27500,05-04-2026,1
+Unemployed,35-44,Ph.D,Technology,Rural,High,0,102500,05-05-2026,1
+Employed,18-24,High School,Finance,Unknown,Low,7,117100,05-06-2026,0
+Unemployed,45-54,Master's,Finance,Mumbai,High,25,77200,05-07-2026,0
+Unemployed,45-54,Ph.D,Unknown,Hyderabad,High,7,39300,05-08-2026,0
+Unemployed,18-24,Ph.D,Technology,Mumbai,Medium,0,93000,05-09-2026,1
+Employed,45-54,Ph.D,Unknown,Urban,Moderate,16,70500,05-10-2026,0
+Unemployed,25-34,Master's,Retail,Bangalore,Low,26,28900,05-11-2026,0
+Unemployed,35-44,Bachelor's,Health,Hyderabad,High,28,52200,05-12-2026,0
+Unemployed,18-24,High School,Retail,Unknown,High,29,6300,13-05-2026,0
+Unknown,25-34,Bachelor's,Retail,Suburban,Low,7,89400,14-05-2026,0
+Unemployed,18-24,Ph.D,Finance,Suburban,Low,0,5800,15-05-2026,1
+Unemployed,18-24,Bachelor's,Retail,Unknown,Low,20,141800,16-05-2026,0
+Unemployed,45-54,Bachelor's,Health,Bangalore,High,0,125800,17-05-2026,1
+Unknown,18-24,High School,Unknown,Delhi,High,20,54800,18-05-2026,0
+Employed,25-34,Bachelor's,Health,Bangalore,Moderate,0,65800,19-05-2026,1
+Unemployed,45-54,High School,Finance,Suburban,Unknown,0,55800,20-05-2026,1
+Employed,35-44,Master's,Technology,Delhi,Low,6,15200,21-05-2026,0
+Unemployed,25-34,High School,Retail,Unknown,High,0,72500,22-05-2026,1
+Unemployed,25-34,Master's,Education,Urban,Low,11,77200,23-05-2026,0
+Unknown,35-44,Master's,Finance,Delhi,Low,1,119900,24-05-2026,0
+Employed,18-24,Ph.D,Technology,Mumbai,Unknown,11,140400,25-05-2026,0
+Employed,18-24,High School,Health,Rural,Low,6,105600,26-05-2026,0
+Unemployed,18-24,Bachelor's,Retail,Mumbai,High,29,139800,27-05-2026,0
+Employed,18-24,Master's,Unknown,Bangalore,Medium,25,52400,28-05-2026,0
+Employed,18-24,Diploma,Finance,Unknown,High,0,77200,29-05-2026,1
+Employed,18-24,Bachelor's,Unknown,Rural,Unknown,2,18400,30-05-2026,0
+Employed,35-44,Ph.D,Retail,Unknown,Medium,8,78000,31-05-2026,0
+Employed,45-54,Diploma,Education,Urban,Medium,1,85400,06-01-2026,0
+Unknown,18-24,High School,Education,Mumbai,Medium,0,48000,06-02-2026,1
+Unemployed,18-24,Bachelor's,Retail,Urban,Low,17,58300,06-03-2026,0
+Employed,55+,Bachelor's,Education,Bangalore,Unknown,0,77200,06-04-2026,1
+Unemployed,18-24,Master's,Retail,Suburban,Low,26,77200,06-05-2026,0
+Unemployed,25-34,High School,Health,Mumbai,Medium,0,66100,06-06-2026,1
+Unknown,45-54,Master's,Retail,Bangalore,Medium,28,48200,06-07-2026,0
+Employed,45-54,Master's,Technology,Rural,High,0,77200,06-08-2026,1
+Unemployed,18-24,Master's,Health,Suburban,Low,5,78700,06-09-2026,0
+Unknown,18-24,Ph.D,Retail,Urban,Low,4,87500,06-10-2026,0
+Unemployed,35-44,Ph.D,Unknown,Delhi,Medium,0,77200,06-11-2026,1
+Employed,18-24,High School,Health,Hyderabad,Low,6,77200,06-12-2026,0
+Unemployed,35-44,Master's,Unknown,Delhi,Moderate,1,70300,13-06-2026,0
+Unknown,18-24,Bachelor's,Unknown,Suburban,High,1,128000,14-06-2026,0
+Employed,18-24,High School,Retail,Urban,Unknown,0,137700,15-06-2026,1
+Unknown,35-44,Diploma,Education,Delhi,Unknown,2,96500,16-06-2026,0
+Unemployed,25-34,High School,Finance,Unknown,High,0,99400,17-06-2026,1
+Employed,35-44,Bachelor's,Technology,Bangalore,Low,0,77200,18-06-2026,1
+Employed,18-24,High School,Retail,Bangalore,High,17,12100,19-06-2026,0
+Employed,18-24,Master's,Retail,Hyderabad,Medium,27,56700,20-06-2026,0
+Employed,25-34,Master's,Unknown,Mumbai,High,0,95300,21-06-2026,1
+Unemployed,45-54,High School,Retail,Rural,High,0,15000,22-06-2026,1
+Unknown,18-24,Master's,Finance,Unknown,High,0,58800,23-06-2026,1
+Employed,55+,High School,Health,Delhi,High,4,6100,24-06-2026,0
+Employed,18-24,High School,Retail,Unknown,Unknown,0,146800,25-06-2026,1
+Employed,55+,High School,Technology,Urban,Moderate,10,77200,26-06-2026,0
+Employed,25-34,Bachelor's,Finance,Rural,Low,0,33600,27-06-2026,1
+Employed,55+,Master's,Health,Hyderabad,Low,4,69300,28-06-2026,0
+Employed,25-34,High School,Finance,Urban,Low,18,77200,29-06-2026,0
+Employed,18-24,Bachelor's,Health,Bangalore,Moderate,0,77200,30-06-2026,1
+Employed,25-34,Bachelor's,Unknown,Delhi,Unknown,23,28500,07-01-2026,0
+Unemployed,25-34,Bachelor's,Health,Urban,Medium,21,30500,07-02-2026,0
+Unknown,18-24,Bachelor's,Retail,Bangalore,High,0,77200,07-03-2026,1
+Unemployed,45-54,Diploma,Health,Urban,High,0,137200,07-04-2026,1
+Employed,18-24,Diploma,Unknown,Mumbai,High,19,77200,07-05-2026,0
+Unemployed,18-24,Diploma,Health,Urban,High,0,77200,07-06-2026,1
+Unknown,25-34,Bachelor's,Education,Bangalore,High,0,59000,07-07-2026,1
+Unemployed,25-34,Master's,Finance,Mumbai,Low,0,143000,07-08-2026,1
+Employed,35-44,Bachelor's,Education,Rural,High,0,9600,07-09-2026,1
+Unemployed,25-34,Bachelor's,Education,Unknown,Medium,19,68200,07-10-2026,0
+Unemployed,25-34,Ph.D,Finance,Urban,Medium,1,77200,07-11-2026,0
+Unemployed,18-24,Ph.D,Retail,Mumbai,High,0,81700,07-12-2026,1
+Unemployed,18-24,Diploma,Education,Mumbai,Medium,5,104700,13-07-2026,0
+Employed,45-54,High School,Retail,Suburban,Medium,0,36000,14-07-2026,1
+Unemployed,35-44,Master's,Health,Urban,High,0,77200,15-07-2026,1
+Employed,25-34,Diploma,Unknown,Rural,Unknown,0,77200,16-07-2026,1
+Unemployed,45-54,Ph.D,Health,Rural,Unknown,0,50500,17-07-2026,1
+Employed,18-24,Diploma,Unknown,Suburban,High,6,55000,18-07-2026,0
+Unemployed,18-24,Bachelor's,Unknown,Urban,Unknown,13,113500,19-07-2026,0
+Unemployed,25-34,Diploma,Education,Delhi,Moderate,25,101200,20-07-2026,0
+Unknown,45-54,Diploma,Education,Hyderabad,Low,25,6100,21-07-2026,0
+Employed,45-54,Diploma,Retail,Urban,High,4,77200,22-07-2026,0
+Employed,18-24,High School,Technology,Rural,High,0,10700,23-07-2026,1
+Unemployed,25-34,Bachelor's,Retail,Urban,High,2,56700,24-07-2026,0
+Unknown,18-24,Bachelor's,Education,Hyderabad,Moderate,11,77200,25-07-2026,0
+Unknown,18-24,Diploma,Unknown,Unknown,High,0,146800,26-07-2026,1
+Unemployed,25-34,Master's,Retail,Delhi,High,2,87600,27-07-2026,0
+Employed,45-54,Master's,Unknown,Delhi,High,9,131600,28-07-2026,0
+Unemployed,35-44,Ph.D,Health,Bangalore,High,0,49000,29-07-2026,1
+Unemployed,25-34,Ph.D,Finance,Delhi,Low,16,49200,30-07-2026,0
+Unknown,18-24,Ph.D,Finance,Hyderabad,Low,18,31700,31-07-2026,0
+Employed,18-24,High School,Technology,Delhi,Moderate,0,77200,08-01-2026,1
+Employed,45-54,Master's,Technology,Urban,High,25,77200,08-02-2026,0
+Employed,25-34,High School,Technology,Urban,Low,11,126300,08-03-2026,0
+Employed,25-34,Bachelor's,Finance,Delhi,Unknown,0,120300,08-04-2026,1
+Unemployed,55+,Ph.D,Retail,Hyderabad,Low,7,65800,08-05-2026,0
+Employed,55+,Bachelor's,Health,Suburban,Medium,10,77200,08-06-2026,0
+Unknown,18-24,Master's,Health,Mumbai,Medium,0,77200,08-07-2026,1
+Employed,18-24,Ph.D,Technology,Suburban,High,0,100300,08-08-2026,1
+Unknown,35-44,Bachelor's,Finance,Urban,Moderate,0,74300,08-09-2026,1
+Employed,35-44,Master's,Technology,Unknown,Moderate,0,77100,08-10-2026,1
+Unknown,18-24,High School,Retail,Delhi,Medium,0,91200,08-11-2026,1
+Employed,18-24,High School,Technology,Mumbai,Low,10,51800,08-12-2026,0
+Unemployed,45-54,Master's,Technology,Mumbai,Unknown,0,90700,13-08-2026,1
+Employed,18-24,Master's,Finance,Delhi,Unknown,25,103400,14-08-2026,0
+Unemployed,35-44,Master's,Health,Delhi,Low,0,24500,15-08-2026,1
+Unknown,35-44,Bachelor's,Retail,Rural,Medium,0,42200,16-08-2026,1
+Unemployed,25-34,Ph.D,Retail,Unknown,Low,20,6700,17-08-2026,0
+Employed,18-24,Bachelor's,Health,Bangalore,Medium,0,137000,18-08-2026,1
+Unemployed,18-24,Master's,Finance,Suburban,Unknown,14,97800,19-08-2026,0
+Employed,35-44,Ph.D,Technology,Mumbai,Low,0,69800,20-08-2026,1
+Employed,35-44,Master's,Health,Rural,Unknown,0,39000,21-08-2026,1
+Unemployed,18-24,Bachelor's,Retail,Urban,Moderate,0,85800,22-08-2026,1
+Employed,55+,Diploma,Retail,Rural,Unknown,15,56400,23-08-2026,0
+Unemployed,25-34,High School,Retail,Urban,Low,10,78100,24-08-2026,0
+Employed,18-24,Master's,Unknown,Rural,Unknown,0,46100,25-08-2026,1
+Unemployed,45-54,Bachelor's,Finance,Unknown,Unknown,0,36400,26-08-2026,1
+Unemployed,35-44,Bachelor's,Technology,Delhi,High,0,12500,27-08-2026,1
+Unemployed,18-24,Master's,Unknown,Delhi,Moderate,18,91800,28-08-2026,0
+Unemployed,18-24,Master's,Health,Bangalore,Low,0,83800,29-08-2026,1
+Employed,55+,Diploma,Education,Mumbai,Low,0,77200,30-08-2026,1
+Employed,25-34,High School,Education,Unknown,Unknown,0,64900,31-08-2026,1
+Unemployed,18-24,Bachelor's,Finance,Urban,High,21,100700,09-01-2026,0
+Employed,18-24,High School,Health,Rural,Unknown,0,66400,09-02-2026,1
+Unemployed,25-34,Bachelor's,Technology,Mumbai,Moderate,11,92000,09-03-2026,0
+Unemployed,18-24,Ph.D,Education,Suburban,Moderate,0,55500,09-04-2026,1
+Unemployed,55+,Ph.D,Education,Rural,Moderate,18,12700,09-05-2026,0
+Employed,45-54,Diploma,Technology,Suburban,High,18,44400,09-06-2026,0
+Unemployed,18-24,Master's,Health,Rural,Low,8,116200,09-07-2026,0
+Employed,18-24,Ph.D,Finance,Unknown,Moderate,0,73900,09-08-2026,1
+Employed,18-24,High School,Unknown,Unknown,Unknown,0,85700,09-09-2026,1
+Unemployed,35-44,Diploma,Education,Mumbai,High,0,77200,09-10-2026,1
+Unknown,18-24,High School,Finance,Unknown,High,0,77200,09-11-2026,1
+Unknown,18-24,Master's,Unknown,Bangalore,Low,0,85300,09-12-2026,1
+Unknown,55+,Bachelor's,Retail,Suburban,Unknown,0,93500,13-09-2026,1
+Unemployed,35-44,Master's,Retail,Delhi,High,3,88100,14-09-2026,0
+Employed,25-34,Ph.D,Finance,Bangalore,High,0,77200,15-09-2026,1
+Employed,45-54,Master's,Unknown,Urban,High,18,77200,16-09-2026,0
+Unemployed,45-54,Bachelor's,Health,Rural,Moderate,13,72700,17-09-2026,0
+Employed,45-54,Master's,Health,Delhi,High,16,27300,18-09-2026,0
+Unemployed,18-24,Bachelor's,Retail,Urban,High,26,127000,19-09-2026,0
+Unemployed,25-34,High School,Finance,Urban,Low,0,57900,20-09-2026,1
+Unknown,18-24,Master's,Health,Mumbai,Medium,0,11000,21-09-2026,1
+Unemployed,45-54,High School,Health,Bangalore,Medium,8,42200,22-09-2026,0
+Unemployed,18-24,Bachelor's,Health,Delhi,Moderate,20,77200,23-09-2026,0
+Unemployed,18-24,High School,Retail,Urban,Unknown,0,49000,24-09-2026,1
+Employed,25-34,Master's,Retail,Mumbai,Low,9,19100,25-09-2026,0
+Unemployed,18-24,Ph.D,Education,Delhi,Moderate,0,77200,26-09-2026,1
+Employed,55+,Diploma,Finance,Bangalore,Low,0,77200,27-09-2026,1
+Unemployed,18-24,Ph.D,Retail,Delhi,Medium,18,75900,28-09-2026,0
+Employed,25-34,Bachelor's,Unknown,Rural,Unknown,0,118400,29-09-2026,1
+Unemployed,18-24,Master's,Technology,Urban,Low,0,77200,30-09-2026,1
+Employed,25-34,Ph.D,Retail,Mumbai,Low,0,131100,10-01-2026,1
+Unemployed,18-24,Diploma,Finance,Delhi,Medium,0,77200,10-02-2026,1
+Unemployed,18-24,Bachelor's,Unknown,Suburban,Low,0,126100,10-03-2026,1
+Employed,25-34,Master's,Finance,Delhi,High,22,71500,10-04-2026,0
+Unknown,18-24,High School,Education,Unknown,Moderate,6,45400,10-05-2026,0
+Employed,45-54,Bachelor's,Health,Mumbai,Medium,5,75400,10-06-2026,0
+Unemployed,45-54,Ph.D,Retail,Delhi,Unknown,0,92500,10-07-2026,1
+Unemployed,18-24,Bachelor's,Technology,Delhi,Low,28,39500,10-08-2026,0
+Employed,18-24,Bachelor's,Unknown,Rural,Low,0,45200,10-09-2026,1
+Unemployed,25-34,Bachelor's,Education,Rural,Low,24,77200,10-10-2026,0
+Employed,55+,Bachelor's,Retail,Mumbai,Low,0,135200,10-11-2026,1
+Employed,18-24,Diploma,Education,Delhi,Low,0,44600,10-12-2026,1
+Employed,18-24,Diploma,Education,Rural,Low,20,96900,13-10-2026,0
+Unemployed,18-24,Bachelor's,Technology,Unknown,Unknown,20,94400,14-10-2026,0
+Unknown,25-34,Master's,Health,Hyderabad,Unknown,25,9800,15-10-2026,0
+Employed,55+,Bachelor's,Technology,Hyderabad,Unknown,0,77200,16-10-2026,1
+Employed,55+,Ph.D,Finance,Mumbai,Low,0,114400,17-10-2026,1
+Employed,18-24,Diploma,Health,Urban,High,0,118000,18-10-2026,1
+Unemployed,18-24,High School,Finance,Bangalore,Medium,0,77200,19-10-2026,1
+Employed,55+,Bachelor's,Retail,Suburban,Medium,0,19900,20-10-2026,1
+Unknown,45-54,Bachelor's,Unknown,Mumbai,High,2,77200,21-10-2026,0
+Employed,25-34,High School,Retail,Mumbai,Low,5,133700,22-10-2026,0
+Unemployed,25-34,Ph.D,Retail,Urban,Medium,0,77200,23-10-2026,1
+Employed,18-24,Bachelor's,Unknown,Urban,Low,3,62000,24-10-2026,0
+Employed,25-34,Bachelor's,Technology,Urban,Unknown,19,77200,25-10-2026,0
+Unemployed,18-24,Ph.D,Retail,Unknown,Low,21,141000,26-10-2026,0
+Unemployed,18-24,Bachelor's,Technology,Urban,Unknown,0,58500,27-10-2026,1
+Employed,18-24,High School,Retail,Urban,Moderate,20,15600,28-10-2026,0
+Employed,45-54,Master's,Health,Hyderabad,High,0,12600,29-10-2026,1
+Unemployed,45-54,High School,Unknown,Unknown,Medium,26,39400,30-10-2026,0
+Unemployed,18-24,High School,Technology,Suburban,Moderate,30,52100,31-10-2026,0
+Unemployed,55+,Bachelor's,Education,Bangalore,High,0,18500,11-01-2026,1
+Unemployed,18-24,Bachelor's,Health,Bangalore,Low,0,95300,11-02-2026,1
+Employed,18-24,Master's,Finance,Urban,Unknown,30,68900,11-03-2026,0
+Unemployed,18-24,Ph.D,Finance,Urban,Medium,0,80500,11-04-2026,0
+Employed,35-44,Bachelor's,Health,Rural,Low,10,77200,11-05-2026,0
+Unknown,25-34,High School,Finance,Urban,Low,0,52500,11-06-2026,1
+Unemployed,18-24,Diploma,Finance,Urban,Unknown,20,80400,11-07-2026,0
+Unemployed,45-54,Master's,Health,Delhi,High,0,74800,11-08-2026,1
+Employed,18-24,High School,Unknown,Bangalore,High,0,141700,11-09-2026,1
+Unemployed,25-34,Bachelor's,Technology,Suburban,High,0,77200,11-10-2026,1
+Unemployed,35-44,High School,Retail,Hyderabad,Unknown,0,14000,11-11-2026,1
+Unemployed,18-24,Diploma,Education,Rural,Medium,0,77200,11-12-2026,1
+Employed,55+,Bachelor's,Retail,Unknown,Moderate,0,77200,13-11-2026,1
+Employed,25-34,Ph.D,Health,Suburban,High,8,45700,14-11-2026,0
+Unemployed,18-24,High School,Finance,Urban,Low,0,44000,15-11-2026,1
+Unemployed,18-24,Master's,Technology,Mumbai,Medium,0,126100,16-11-2026,1
+Unemployed,18-24,High School,Finance,Suburban,Low,0,77200,17-11-2026,1
+Unemployed,18-24,Ph.D,Unknown,Mumbai,Moderate,0,141500,18-11-2026,1
+Unemployed,18-24,Master's,Health,Urban,Medium,0,9700,19-11-2026,1
+Unemployed,35-44,Bachelor's,Retail,Urban,Unknown,0,30500,20-11-2026,1
+Unemployed,35-44,High School,Retail,Rural,Low,5,63300,21-11-2026,0
+Unknown,55+,Diploma,Technology,Hyderabad,Unknown,24,100000,22-11-2026,0
+Unemployed,25-34,Diploma,Unknown,Bangalore,High,0,145200,23-11-2026,1
+Unemployed,18-24,High School,Finance,Mumbai,Low,0,77200,24-11-2026,1
+Employed,45-54,Ph.D,Finance,Unknown,High,24,22000,25-11-2026,0
+Unknown,18-24,High School,Health,Urban,Unknown,12,77200,26-11-2026,0
+Unemployed,18-24,Bachelor's,Technology,Suburban,High,0,116100,27-11-2026,1
+Unemployed,18-24,Ph.D,Health,Rural,Low,24,122900,28-11-2026,0
+Unemployed,18-24,Bachelor's,Unknown,Suburban,High,22,19800,29-11-2026,0
+Unemployed,18-24,Master's,Health,Hyderabad,Low,0,77200,30-11-2026,1
+Employed,18-24,Ph.D,Health,Rural,Unknown,0,123600,12-01-2026,1
+Employed,18-24,Bachelor's,Finance,Suburban,Medium,0,27300,12-02-2026,1
+Employed,25-34,Master's,Finance,Hyderabad,Moderate,0,11500,12-03-2026,1
+Employed,55+,Master's,Retail,Bangalore,Unknown,23,76200,12-04-2026,0
+Unemployed,25-34,High School,Technology,Bangalore,Low,30,103900,12-05-2026,0
+Unemployed,55+,High School,Technology,Mumbai,Unknown,13,58900,12-06-2026,0
+Employed,18-24,Ph.D,Technology,Hyderabad,High,0,44900,12-07-2026,1
+Unemployed,25-34,Bachelor's,Health,Unknown,Unknown,18,122600,12-08-2026,0
+Unemployed,25-34,High School,Finance,Suburban,Low,30,19300,12-09-2026,0
+Employed,25-34,Diploma,Finance,Delhi,Moderate,0,11700,12-10-2026,1
+Unknown,18-24,Ph.D,Retail,Rural,Moderate,0,117200,12-11-2026,1
+Unemployed,18-24,Ph.D,Education,Hyderabad,Medium,0,143100,12-12-2026,1
+Employed,25-34,Bachelor's,Unknown,Urban,Medium,0,98200,13-12-2026,1
+Employed,45-54,Diploma,Technology,Bangalore,High,30,109500,14-12-2026,0
+Employed,18-24,Diploma,Finance,Mumbai,High,28,124100,15-12-2026,0
+Unemployed,18-24,High School,Retail,Delhi,Unknown,1,10700,16-12-2026,0
+Employed,55+,Ph.D,Health,Urban,High,0,58300,17-12-2026,1
+Unemployed,18-24,Master's,Education,Bangalore,Low,5,77200,18-12-2026,0
+Unemployed,55+,Diploma,Retail,Mumbai,Moderate,0,132200,19-12-2026,1
+Unemployed,18-24,Ph.D,Technology,Suburban,High,0,77200,20-12-2026,1
+Employed,35-44,Master's,Unknown,Rural,Low,3,141500,21-12-2026,0
+Unemployed,35-44,Bachelor's,Health,Urban,Moderate,10,142300,22-12-2026,0
+Employed,18-24,Bachelor's,Technology,Bangalore,Moderate,0,77200,23-12-2026,1
+Employed,18-24,Bachelor's,Technology,Bangalore,High,7,107400,24-12-2026,0
+Employed,25-34,Bachelor's,Unknown,Mumbai,Low,6,31200,25-12-2026,0
+Unemployed,18-24,Ph.D,Finance,Hyderabad,Low,25,76500,26-12-2026,0
+Employed,18-24,Master's,Education,Hyderabad,Low,0,72700,27-12-2026,1
+Unknown,45-54,Master's,Health,Rural,Low,6,60300,28-12-2026,0
+Employed,45-54,High School,Retail,Urban,Low,12,113500,29-12-2026,0
+Unemployed,18-24,Bachelor's,Technology,Hyderabad,Moderate,28,51000,30-12-2026,0
+Employed,25-34,Bachelor's,Technology,Delhi,Low,29,146700,31-12-2026,0
+Unemployed,18-24,Ph.D,Finance,Urban,Unknown,0,34300,01-01-2027,1
+Employed,25-34,Master's,Technology,Hyderabad,High,24,27900,01-02-2027,0
+Employed,45-54,Ph.D,Health,Urban,Low,4,77200,01-03-2027,0
+Employed,45-54,Master's,Unknown,Delhi,High,1,51500,01-04-2027,0
+Unemployed,35-44,Master's,Retail,Bangalore,Low,0,32800,01-05-2027,1
+Employed,25-34,Master's,Retail,Bangalore,Moderate,4,97900,01-06-2027,0
+Unemployed,18-24,Master's,Finance,Rural,Unknown,0,104200,01-07-2027,1
+Employed,35-44,Ph.D,Education,Hyderabad,Unknown,0,77200,01-08-2027,1
+Employed,18-24,Master's,Finance,Rural,Low,27,61300,01-09-2027,0
+Unemployed,25-34,Bachelor's,Retail,Bangalore,High,18,77200,01-10-2027,0
+Unemployed,18-24,Bachelor's,Finance,Suburban,High,14,119300,01-11-2027,0
+Unemployed,18-24,Ph.D,Health,Urban,Moderate,25,22100,01-12-2027,0
+Unknown,18-24,Ph.D,Technology,Rural,Low,0,46100,13-01-2027,1
+Unemployed,55+,High School,Health,Urban,Low,16,77200,14-01-2027,0
+Unemployed,25-34,High School,Unknown,Suburban,High,0,28700,15-01-2027,1
+Employed,18-24,Bachelor's,Unknown,Urban,Low,26,62700,16-01-2027,0
+Unemployed,18-24,High School,Retail,Suburban,Medium,0,93000,17-01-2027,1
+Employed,18-24,Bachelor's,Health,Suburban,Medium,0,52300,18-01-2027,1
+Unemployed,45-54,Diploma,Retail,Urban,Low,0,147000,19-01-2027,1
+Unemployed,25-34,Master's,Finance,Urban,Low,14,77200,20-01-2027,0
+Employed,55+,Ph.D,Retail,Urban,High,0,78600,21-01-2027,1
+Unemployed,18-24,Bachelor's,Technology,Mumbai,Low,0,77200,22-01-2027,1
+Unemployed,25-34,High School,Retail,Suburban,High,22,114600,23-01-2027,0
+Unknown,55+,Diploma,Technology,Bangalore,High,0,94400,24-01-2027,1
+Unknown,35-44,Bachelor's,Technology,Suburban,High,13,53300,25-01-2027,0
+Unemployed,18-24,High School,Retail,Bangalore,Medium,0,21400,26-01-2027,1
+Unemployed,35-44,Bachelor's,Finance,Urban,Low,0,135700,27-01-2027,1
+Unemployed,45-54,Ph.D,Technology,Bangalore,High,21,112400,28-01-2027,0
+Unemployed,25-34,High School,Health,Mumbai,Low,18,20700,29-01-2027,0
+Unemployed,18-24,Bachelor's,Retail,Hyderabad,Medium,0,77200,30-01-2027,1
+Employed,45-54,High School,Technology,Suburban,High,0,50100,31-01-2027,1
+Unknown,18-24,Bachelor's,Technology,Hyderabad,Medium,0,113000,02-01-2027,1
+Unemployed,35-44,High School,Unknown,Mumbai,Unknown,0,77200,02-02-2027,1
+Employed,35-44,Diploma,Retail,Bangalore,Unknown,16,20900,02-03-2027,0
+Employed,18-24,Bachelor's,Finance,Rural,High,26,113400,02-04-2027,0
+Unemployed,25-34,Diploma,Finance,Rural,Unknown,8,126000,02-05-2027,0
+Employed,18-24,Bachelor's,Retail,Delhi,Moderate,27,136600,02-06-2027,0
+Employed,18-24,Bachelor's,Finance,Suburban,Medium,0,8400,02-07-2027,1
+Employed,25-34,Bachelor's,Retail,Urban,Low,18,143900,02-08-2027,0
+Employed,35-44,Bachelor's,Technology,Hyderabad,High,30,9400,02-09-2027,0
+Unemployed,18-24,Diploma,Unknown,Unknown,Medium,5,77200,02-10-2027,0
+Employed,18-24,High School,Finance,Unknown,Unknown,9,80800,02-11-2027,0
+Unemployed,25-34,Master's,Retail,Urban,High,11,66000,02-12-2027,0
+Unknown,25-34,Master's,Health,Delhi,Low,17,30000,13-02-2027,0
+Unemployed,55+,Master's,Retail,Urban,Low,0,99200,14-02-2027,1
+Unemployed,55+,Master's,Technology,Urban,Unknown,18,146000,15-02-2027,0
+Unknown,35-44,Ph.D,Finance,Rural,Unknown,0,57600,16-02-2027,1
+Employed,18-24,Diploma,Retail,Urban,High,13,95200,17-02-2027,0
+Unemployed,45-54,Ph.D,Retail,Rural,Low,20,36100,18-02-2027,0
+Unemployed,18-24,High School,Technology,Hyderabad,High,0,47300,19-02-2027,1
+Unemployed,18-24,Master's,Education,Urban,High,29,103200,20-02-2027,0
+Unemployed,35-44,High School,Retail,Urban,High,26,77200,21-02-2027,0
+Employed,45-54,Bachelor's,Finance,Hyderabad,Medium,0,94000,22-02-2027,1
+Employed,55+,Diploma,Unknown,Rural,Moderate,0,35100,23-02-2027,1
+Unemployed,55+,Bachelor's,Finance,Suburban,Unknown,0,104700,24-02-2027,1
+Unemployed,35-44,Bachelor's,Technology,Mumbai,Moderate,0,118800,25-02-2027,0
+Employed,18-24,High School,Finance,Urban,Medium,19,114300,26-02-2027,0
+Employed,55+,Diploma,Finance,Rural,Moderate,0,77200,27-02-2027,1
+Employed,35-44,Ph.D,Technology,Unknown,Medium,24,77200,28-02-2027,0
+Unemployed,18-24,Ph.D,Finance,Bangalore,Moderate,29,77200,03-01-2027,0
+Employed,18-24,Diploma,Health,Mumbai,Unknown,0,95200,03-02-2027,1
+Employed,18-24,Bachelor's,Retail,Delhi,High,0,123900,03-03-2027,1
+Employed,25-34,Bachelor's,Retail,Hyderabad,Unknown,29,136500,03-04-2027,0
+Unemployed,18-24,Bachelor's,Retail,Urban,Medium,12,105100,03-05-2027,0
+Employed,18-24,High School,Retail,Bangalore,Medium,7,85100,03-06-2027,0
+Employed,18-24,Ph.D,Health,Rural,High,7,100800,03-07-2027,0
+Employed,18-24,Bachelor's,Unknown,Urban,Unknown,0,27200,03-08-2027,1
+Unemployed,18-24,Diploma,Technology,Mumbai,Moderate,0,51100,03-09-2027,0
+Unemployed,55+,Bachelor's,Finance,Rural,High,7,79200,03-10-2027,0
+Unemployed,45-54,Bachelor's,Technology,Hyderabad,High,0,10700,03-11-2027,1
+Employed,18-24,Diploma,Retail,Hyderabad,Medium,8,91300,03-12-2027,0
+Unemployed,45-54,Bachelor's,Health,Delhi,Low,0,65200,13-03-2027,1
+Employed,55+,Master's,Unknown,Urban,Unknown,13,98700,14-03-2027,0
+Employed,55+,Bachelor's,Technology,Delhi,Medium,0,59500,15-03-2027,1
+Unemployed,55+,Ph.D,Technology,Hyderabad,Low,1,138300,16-03-2027,0
+Employed,18-24,High School,Retail,Rural,Unknown,9,43500,17-03-2027,0
+Unknown,25-34,Ph.D,Finance,Bangalore,Moderate,0,9400,18-03-2027,1
+Unemployed,18-24,Bachelor's,Technology,Delhi,Medium,1,34800,19-03-2027,0
+Unknown,45-54,Bachelor's,Health,Mumbai,Low,24,126400,20-03-2027,0
+Unemployed,18-24,High School,Education,Hyderabad,Unknown,0,77200,21-03-2027,1
+Unemployed,45-54,Bachelor's,Health,Urban,High,25,79900,22-03-2027,0
+Unemployed,18-24,Diploma,Education,Hyderabad,High,0,69000,23-03-2027,1
+Employed,25-34,Ph.D,Health,Unknown,High,0,101400,24-03-2027,1
+Unemployed,25-34,High School,Technology,Hyderabad,High,2,46000,25-03-2027,0
+Unemployed,35-44,High School,Health,Urban,Low,0,131800,26-03-2027,1
+Unemployed,18-24,High School,Technology,Mumbai,Low,0,149100,27-03-2027,1
+Unemployed,18-24,Bachelor's,Finance,Mumbai,Unknown,0,35600,28-03-2027,1
+Unknown,25-34,Ph.D,Finance,Rural,Unknown,27,77100,29-03-2027,0
+Unemployed,18-24,Bachelor's,Health,Suburban,Medium,0,56400,30-03-2027,1
+Unemployed,25-34,Bachelor's,Retail,Mumbai,High,18,83000,31-03-2027,0
+Employed,18-24,Diploma,Technology,Suburban,High,10,21400,04-01-2027,0
+Employed,18-24,High School,Technology,Mumbai,Unknown,20,82600,04-02-2027,0
+Employed,55+,Ph.D,Finance,Urban,Low,0,106100,04-03-2027,1
+Employed,18-24,Diploma,Retail,Bangalore,High,17,77200,04-04-2027,0
+Employed,25-34,High School,Finance,Hyderabad,Low,24,29900,04-05-2027,0
+Unemployed,25-34,Bachelor's,Finance,Hyderabad,Moderate,0,125600,04-06-2027,1
+Employed,45-54,Bachelor's,Finance,Mumbai,Moderate,0,77200,04-07-2027,1
+Unemployed,55+,Diploma,Health,Hyderabad,Medium,0,22700,04-08-2027,1
+Unemployed,18-24,High School,Finance,Hyderabad,High,6,138500,04-09-2027,0
+Employed,18-24,High School,Education,Bangalore,High,25,12100,04-10-2027,0
+Employed,45-54,Master's,Unknown,Rural,Low,6,77200,04-11-2027,0
+Unemployed,18-24,High School,Finance,Rural,High,1,19800,04-12-2027,0
+Employed,25-34,High School,Technology,Unknown,High,16,119600,13-04-2027,0
+Unemployed,45-54,Bachelor's,Unknown,Delhi,Low,0,22500,14-04-2027,1
+Unknown,35-44,Bachelor's,Retail,Rural,Unknown,0,149300,15-04-2027,1
+Unknown,25-34,High School,Retail,Urban,Low,12,109300,16-04-2027,0
+Employed,18-24,Bachelor's,Education,Unknown,High,0,112600,17-04-2027,1
+Employed,25-34,Diploma,Technology,Mumbai,Low,15,132900,18-04-2027,0
+Employed,25-34,Ph.D,Health,Urban,Medium,0,77200,19-04-2027,1
+Unemployed,18-24,Ph.D,Finance,Mumbai,High,0,57400,20-04-2027,1
+Employed,35-44,Bachelor's,Retail,Mumbai,Moderate,1,54900,21-04-2027,0
+Unemployed,45-54,High School,Retail,Mumbai,Medium,0,77200,22-04-2027,1
+Unemployed,25-34,Ph.D,Health,Suburban,Medium,7,68300,23-04-2027,0
+Employed,35-44,High School,Retail,Bangalore,Low,17,68700,24-04-2027,0
+Unemployed,25-34,Ph.D,Health,Urban,Low,10,90800,25-04-2027,0
+Unknown,45-54,Master's,Retail,Urban,Unknown,0,91400,26-04-2027,1
+Unemployed,18-24,Master's,Unknown,Suburban,Low,29,115000,27-04-2027,0
+Employed,18-24,Bachelor's,Retail,Urban,High,5,87200,28-04-2027,0
+Unemployed,35-44,Bachelor's,Finance,Rural,High,0,100100,29-04-2027,1
+Unemployed,25-34,Bachelor's,Finance,Urban,Unknown,0,58000,30-04-2027,1
+Unemployed,35-44,Diploma,Technology,Suburban,Low,0,77200,05-01-2027,1
+Unemployed,55+,Bachelor's,Finance,Mumbai,Moderate,21,123600,05-02-2027,0
+Unemployed,35-44,Diploma,Retail,Unknown,High,21,141100,05-03-2027,0
+Unemployed,45-54,Diploma,Retail,Urban,Moderate,0,77200,05-04-2027,1
+Employed,25-34,Master's,Retail,Delhi,High,0,80700,05-05-2027,1
+Unemployed,45-54,Bachelor's,Health,Rural,Low,0,47100,05-06-2027,1
+Unknown,25-34,Diploma,Health,Delhi,High,6,77200,05-07-2027,0
+Employed,18-24,Bachelor's,Finance,Bangalore,High,0,77200,05-08-2027,1
+Employed,35-44,Bachelor's,Health,Unknown,Low,0,50500,05-09-2027,1
+Employed,18-24,High School,Finance,Rural,High,0,77200,05-10-2027,1
+Unemployed,35-44,Bachelor's,Health,Mumbai,High,0,77200,05-11-2027,1
+Unemployed,25-34,High School,Education,Urban,High,13,43000,05-12-2027,0
+Unknown,18-24,Bachelor's,Retail,Urban,High,12,41900,13-05-2027,0
+Unknown,18-24,High School,Retail,Unknown,Low,19,5800,14-05-2027,0
+Employed,18-24,Diploma,Finance,Delhi,Low,0,149300,15-05-2027,1
+Employed,18-24,Bachelor's,Health,Delhi,Low,0,6500,16-05-2027,1
+Employed,25-34,Master's,Technology,Bangalore,Low,4,122500,17-05-2027,0
+Employed,25-34,Master's,Retail,Mumbai,Moderate,0,140800,18-05-2027,1
+Employed,18-24,Bachelor's,Education,Hyderabad,Low,0,77200,19-05-2027,1
+Unknown,45-54,Master's,Finance,Delhi,Unknown,0,27100,20-05-2027,1
+Employed,25-34,High School,Technology,Mumbai,High,0,110800,21-05-2027,1
+Unemployed,25-34,High School,Technology,Rural,Low,0,18800,22-05-2027,1
+Unemployed,25-34,Bachelor's,Retail,Delhi,Low,20,77200,23-05-2027,0
+Unemployed,25-34,High School,Retail,Suburban,Low,19,77200,24-05-2027,0
+Unemployed,25-34,Ph.D,Retail,Delhi,Low,29,34700,25-05-2027,0
+Unemployed,18-24,High School,Unknown,Hyderabad,Medium,0,64100,26-05-2027,1
+Unemployed,18-24,Master's,Health,Bangalore,Moderate,2,77200,27-05-2027,0
+Unknown,45-54,Bachelor's,Technology,Rural,Unknown,0,16400,28-05-2027,1
+Employed,18-24,Master's,Retail,Hyderabad,Low,14,14100,29-05-2027,0
+Employed,25-34,Bachelor's,Technology,Hyderabad,High,3,82900,30-05-2027,0
+Employed,35-44,Ph.D,Unknown,Delhi,Low,0,49700,31-05-2027,1
+Employed,25-34,Ph.D,Health,Urban,Medium,0,77200,06-01-2027,0
+Unknown,25-34,Bachelor's,Technology,Bangalore,Medium,0,118600,06-02-2027,1
+Employed,18-24,Bachelor's,Retail,Urban,Medium,0,77200,06-03-2027,1
+Unemployed,25-34,Master's,Unknown,Unknown,High,0,77200,06-04-2027,1
+Employed,18-24,High School,Finance,Bangalore,High,0,88600,06-05-2027,1
+Employed,45-54,Ph.D,Health,Suburban,Unknown,0,110000,06-06-2027,1
+Employed,45-54,Bachelor's,Health,Rural,High,2,20200,06-07-2027,0
+Employed,45-54,Diploma,Retail,Hyderabad,Moderate,27,54800,06-08-2027,0
+Unemployed,25-34,Ph.D,Retail,Bangalore,Low,22,77200,06-09-2027,0
+Unemployed,25-34,Diploma,Education,Hyderabad,Medium,0,77200,06-10-2027,1
+Unemployed,25-34,Ph.D,Unknown,Urban,High,16,53100,06-11-2027,0
+Unknown,18-24,Master's,Retail,Urban,Low,0,39600,06-12-2027,1
+Unemployed,25-34,Bachelor's,Health,Urban,High,0,77200,13-06-2027,1
+Employed,25-34,Ph.D,Finance,Bangalore,Medium,22,60300,14-06-2027,0
+Unemployed,18-24,Bachelor's,Technology,Delhi,Unknown,15,77200,15-06-2027,0
+Employed,55+,Master's,Finance,Urban,Unknown,0,77200,16-06-2027,1
+Unemployed,18-24,Diploma,Health,Suburban,Moderate,0,50600,17-06-2027,1
+Unemployed,45-54,High School,Finance,Delhi,Unknown,10,77200,18-06-2027,0
+Employed,18-24,Master's,Retail,Hyderabad,Medium,0,115300,19-06-2027,1
+Employed,18-24,High School,Finance,Hyderabad,High,0,70900,20-06-2027,1
+Employed,25-34,High School,Retail,Rural,Low,16,26200,21-06-2027,0
+Unemployed,25-34,Bachelor's,Finance,Urban,High,0,145300,22-06-2027,1
+Unemployed,45-54,Bachelor's,Technology,Unknown,Medium,18,77200,23-06-2027,0
+Unemployed,55+,Diploma,Retail,Urban,Medium,3,77200,24-06-2027,0
+Employed,45-54,Bachelor's,Technology,Mumbai,High,14,16400,25-06-2027,0
+Employed,18-24,Ph.D,Technology,Bangalore,Unknown,2,88000,26-06-2027,0
+Employed,25-34,Ph.D,Education,Rural,Low,0,77200,27-06-2027,1
+Employed,25-34,High School,Education,Unknown,High,0,98500,28-06-2027,0
+Employed,18-24,Master's,Technology,Mumbai,High,0,77200,29-06-2027,1
+Employed,35-44,High School,Health,Urban,High,0,59000,30-06-2027,1
+Unemployed,35-44,Master's,Health,Hyderabad,Low,0,119600,07-01-2027,1
+Unemployed,35-44,Ph.D,Retail,Rural,Medium,3,142800,07-02-2027,0
+Unemployed,25-34,Ph.D,Finance,Rural,High,27,28500,07-03-2027,0
+Employed,18-24,High School,Health,Mumbai,Medium,6,37900,07-04-2027,0
+Unemployed,35-44,High School,Retail,Hyderabad,Low,4,32100,07-05-2027,0
+Employed,45-54,Diploma,Finance,Delhi,Medium,9,89800,07-06-2027,0
+Unemployed,18-24,Master's,Health,Rural,Low,0,103100,07-07-2027,1
+Unemployed,18-24,Bachelor's,Health,Bangalore,High,0,119700,07-08-2027,1
+Employed,18-24,Ph.D,Health,Urban,Unknown,0,77200,07-09-2027,1
+Unemployed,35-44,Master's,Technology,Suburban,High,26,72100,07-10-2027,0
+Employed,45-54,Ph.D,Finance,Unknown,Unknown,0,77200,07-11-2027,1
+Employed,55+,Ph.D,Technology,Unknown,Medium,12,59400,07-12-2027,0
+Employed,55+,Bachelor's,Finance,Rural,High,0,100400,13-07-2027,1
+Employed,18-24,Ph.D,Retail,Unknown,Low,0,91200,14-07-2027,1
+Unemployed,25-34,Master's,Education,Mumbai,Low,22,89300,15-07-2027,0
+Employed,18-24,Bachelor's,Health,Rural,Medium,0,45200,16-07-2027,1
+Employed,18-24,Diploma,Unknown,Suburban,Moderate,28,132100,17-07-2027,0
+Employed,25-34,Diploma,Health,Unknown,Low,0,83300,18-07-2027,1
+Employed,18-24,Master's,Health,Mumbai,High,0,40200,19-07-2027,1
+Unemployed,45-54,Ph.D,Finance,Urban,High,9,132200,20-07-2027,0
+Unemployed,18-24,Master's,Retail,Bangalore,High,8,139200,21-07-2027,0
+Unemployed,55+,Master's,Health,Bangalore,Low,11,34300,22-07-2027,0
+Unemployed,18-24,High School,Retail,Delhi,Low,10,133700,23-07-2027,0
+Unemployed,35-44,High School,Unknown,Bangalore,Unknown,0,108500,24-07-2027,1
+Unknown,35-44,Diploma,Finance,Bangalore,Low,0,61700,25-07-2027,1
+Unemployed,18-24,Ph.D,Health,Unknown,High,0,79900,26-07-2027,1
+Unemployed,55+,Ph.D,Retail,Suburban,Moderate,22,125000,27-07-2027,0
+Unemployed,18-24,High School,Technology,Urban,Unknown,12,95200,28-07-2027,0
+Employed,55+,Bachelor's,Unknown,Delhi,Unknown,0,124800,29-07-2027,1
+Employed,25-34,Bachelor's,Unknown,Hyderabad,Moderate,7,104200,30-07-2027,0
+Unknown,18-24,Master's,Technology,Urban,Low,22,136300,31-07-2027,0
+Employed,25-34,High School,Retail,Delhi,Low,0,77200,08-01-2027,1
+Employed,35-44,Master's,Unknown,Bangalore,Medium,0,77200,08-02-2027,1
+Employed,18-24,Bachelor's,Unknown,Rural,High,0,113400,08-03-2027,1
+Employed,45-54,High School,Technology,Unknown,Low,26,77200,08-04-2027,0
+Unemployed,45-54,Bachelor's,Health,Rural,Low,24,54900,08-05-2027,0
+Unknown,18-24,Bachelor's,Technology,Delhi,Moderate,9,103000,08-06-2027,0
+Unemployed,25-34,Bachelor's,Technology,Delhi,Moderate,0,86400,08-07-2027,1
+Employed,18-24,Ph.D,Technology,Urban,Low,26,76300,08-08-2027,0
+Unknown,18-24,High School,Retail,Suburban,Low,25,139000,08-09-2027,0
+Unemployed,18-24,Bachelor's,Retail,Urban,Medium,27,58600,08-10-2027,0
+Employed,18-24,Master's,Retail,Suburban,Low,0,135500,08-11-2027,1
+Employed,18-24,Diploma,Health,Urban,Unknown,22,68300,08-12-2027,0
+Unemployed,55+,Bachelor's,Retail,Delhi,Low,1,51700,13-08-2027,0
+Employed,35-44,Master's,Finance,Delhi,Medium,0,77200,14-08-2027,1
+Unemployed,18-24,Ph.D,Retail,Rural,Low,0,126100,15-08-2027,0
+Unknown,18-24,Diploma,Finance,Urban,Unknown,14,93400,16-08-2027,0
+Employed,55+,Master's,Unknown,Hyderabad,Low,29,77200,17-08-2027,0
+Unknown,25-34,Master's,Health,Delhi,High,0,25200,18-08-2027,1
+Unemployed,25-34,Master's,Health,Mumbai,Moderate,16,114200,19-08-2027,0
+Unknown,25-34,High School,Retail,Hyderabad,Unknown,12,103700,20-08-2027,0
+Employed,18-24,Bachelor's,Education,Suburban,Moderate,0,76200,21-08-2027,1
+Employed,18-24,Ph.D,Unknown,Urban,Moderate,3,147900,22-08-2027,0
+Unemployed,35-44,High School,Finance,Urban,Medium,30,65500,23-08-2027,0
+Unknown,25-34,Bachelor's,Health,Urban,High,28,149300,24-08-2027,0
+Unemployed,25-34,Diploma,Health,Suburban,Low,0,77200,25-08-2027,1
+Employed,25-34,Diploma,Technology,Bangalore,High,23,77200,26-08-2027,0
+Employed,18-24,High School,Technology,Rural,High,0,107700,27-08-2027,1
+Unemployed,45-54,High School,Technology,Hyderabad,Low,0,77200,28-08-2027,1
+Employed,55+,Ph.D,Unknown,Bangalore,Low,5,142800,29-08-2027,0
+Unemployed,25-34,Ph.D,Finance,Urban,Low,0,77200,30-08-2027,1
+Employed,35-44,Bachelor's,Technology,Bangalore,Unknown,0,8200,31-08-2027,1
+Employed,18-24,Diploma,Finance,Delhi,High,0,77200,09-01-2027,1
+Unknown,35-44,Diploma,Unknown,Unknown,High,0,38200,09-02-2027,1
+Unemployed,25-34,Diploma,Education,Unknown,High,0,77200,09-03-2027,1
+Unemployed,25-34,Bachelor's,Retail,Urban,High,2,15200,09-04-2027,0
+Employed,55+,Diploma,Unknown,Suburban,High,0,77200,09-05-2027,1
+Unemployed,55+,Master's,Finance,Delhi,Moderate,23,33200,09-06-2027,0
+Unemployed,18-24,High School,Retail,Mumbai,Low,29,25900,09-07-2027,0
+Unemployed,35-44,Ph.D,Health,Unknown,Medium,0,28800,09-08-2027,1
+Employed,25-34,High School,Finance,Hyderabad,High,0,77200,09-09-2027,1
+Unemployed,18-24,High School,Retail,Delhi,Low,0,41600,09-10-2027,1
+Unemployed,18-24,Bachelor's,Health,Hyderabad,Unknown,16,77200,09-11-2027,0
+Employed,25-34,Bachelor's,Retail,Urban,Medium,4,77200,09-12-2027,0
+Unknown,55+,High School,Retail,Delhi,Moderate,0,16900,13-09-2027,1
+Employed,25-34,Master's,Health,Urban,High,25,133500,14-09-2027,0
+Unemployed,25-34,Bachelor's,Retail,Urban,Unknown,0,105500,15-09-2027,1
+Employed,35-44,Master's,Finance,Delhi,Unknown,0,25500,16-09-2027,1
+Employed,45-54,High School,Health,Unknown,High,7,105400,17-09-2027,0
+Unknown,25-34,High School,Technology,Mumbai,Unknown,12,34000,18-09-2027,0
+Unemployed,45-54,High School,Finance,Mumbai,Low,0,113200,19-09-2027,1
+Employed,18-24,Ph.D,Finance,Rural,Low,27,83600,20-09-2027,0
+Employed,25-34,Master's,Health,Suburban,Unknown,3,147900,21-09-2027,0
+Employed,18-24,Ph.D,Finance,Suburban,Unknown,4,17200,22-09-2027,0
+Unemployed,35-44,High School,Finance,Suburban,Low,27,77200,23-09-2027,0
+Unemployed,35-44,Master's,Finance,Hyderabad,Low,0,7000,24-09-2027,1
+Employed,25-34,Ph.D,Retail,Suburban,Medium,21,77200,25-09-2027,0
+Employed,18-24,Bachelor's,Finance,Delhi,High,0,77200,26-09-2027,1
+Unemployed,55+,Master's,Health,Unknown,High,11,77200,27-09-2027,0
+Employed,18-24,Bachelor's,Technology,Rural,Moderate,0,137500,28-09-2027,1
+Unemployed,45-54,Diploma,Retail,Suburban,Medium,28,12600,29-09-2027,0
+Employed,25-34,Bachelor's,Finance,Bangalore,High,18,142900,30-09-2027,0
+Unemployed,18-24,Bachelor's,Technology,Bangalore,Low,21,77200,10-01-2027,0
+Unemployed,25-34,Bachelor's,Unknown,Mumbai,Moderate,14,77200,10-02-2027,0
+Employed,18-24,High School,Education,Urban,High,0,77200,10-03-2027,1
+Employed,35-44,Ph.D,Technology,Mumbai,Low,23,129200,10-04-2027,0
+Unknown,25-34,Ph.D,Retail,Urban,High,8,77200,10-05-2027,0
+Unknown,25-34,High School,Retail,Bangalore,Low,0,68800,10-06-2027,1
+Employed,18-24,Diploma,Technology,Urban,High,6,103300,10-07-2027,0
+Unemployed,25-34,High School,Education,Urban,Medium,14,63800,10-08-2027,0
+Unknown,18-24,Bachelor's,Unknown,Suburban,High,11,140300,10-09-2027,0
+Employed,55+,Bachelor's,Finance,Rural,Low,0,73000,10-10-2027,1
+Unemployed,25-34,High School,Health,Hyderabad,Moderate,9,114500,10-11-2027,0
+Employed,18-24,Diploma,Finance,Delhi,Low,13,59500,10-12-2027,0
+Unemployed,18-24,Bachelor's,Retail,Hyderabad,Medium,25,43400,13-10-2027,0
+Employed,18-24,Bachelor's,Finance,Suburban,Medium,0,17800,14-10-2027,1
+Employed,45-54,High School,Health,Delhi,Unknown,0,14100,15-10-2027,1
+Employed,18-24,Master's,Health,Urban,Medium,9,77200,16-10-2027,0
+Employed,18-24,Master's,Finance,Hyderabad,Unknown,0,77200,17-10-2027,1
+Employed,25-34,Bachelor's,Health,Urban,High,0,119400,18-10-2027,1
+Unknown,55+,Master's,Finance,Delhi,Low,0,101200,19-10-2027,1
+Employed,18-24,Ph.D,Technology,Rural,Unknown,0,96900,20-10-2027,1
+Unemployed,18-24,Bachelor's,Finance,Hyderabad,High,7,77200,21-10-2027,0
+Unknown,18-24,Master's,Finance,Rural,Moderate,7,80700,22-10-2027,0
+Unknown,25-34,Diploma,Education,Rural,Moderate,0,30000,23-10-2027,1
+Unemployed,25-34,Bachelor's,Technology,Suburban,Medium,0,38400,24-10-2027,1
+Unemployed,55+,Bachelor's,Unknown,Hyderabad,High,11,122000,25-10-2027,0
+Employed,35-44,Bachelor's,Technology,Urban,Medium,0,41000,26-10-2027,1
+Unemployed,25-34,Bachelor's,Technology,Hyderabad,Medium,16,34600,27-10-2027,0
+Employed,25-34,Master's,Health,Unknown,Moderate,0,77200,28-10-2027,1
+Employed,18-24,Master's,Retail,Hyderabad,Unknown,7,148200,29-10-2027,0
+Unemployed,35-44,High School,Finance,Bangalore,Moderate,0,88000,30-10-2027,1
+Employed,45-54,Bachelor's,Retail,Unknown,Low,26,60000,31-10-2027,0
+Employed,55+,Bachelor's,Education,Unknown,High,0,78300,11-01-2027,1
+Employed,35-44,Master's,Finance,Unknown,High,22,38900,11-02-2027,0
+Unknown,25-34,Master's,Unknown,Unknown,High,15,67800,11-03-2027,0
+Unemployed,25-34,Bachelor's,Retail,Suburban,Unknown,0,77200,11-04-2027,1
+Unknown,18-24,Bachelor's,Technology,Delhi,Unknown,17,44000,11-05-2027,0
+Unknown,18-24,High School,Unknown,Urban,Moderate,0,111900,11-06-2027,1
+Unemployed,35-44,Bachelor's,Finance,Suburban,Medium,19,11500,11-07-2027,0
+Employed,25-34,Bachelor's,Education,Mumbai,High,0,41600,11-08-2027,1
+Employed,45-54,Bachelor's,Retail,Unknown,High,0,28100,11-09-2027,1
+Employed,25-34,Bachelor's,Finance,Unknown,Low,0,97500,11-10-2027,1
+Employed,25-34,Master's,Technology,Unknown,Low,19,43100,11-11-2027,0
+Unemployed,18-24,Bachelor's,Finance,Suburban,High,0,128400,11-12-2027,1
+Unemployed,45-54,Bachelor's,Retail,Bangalore,Unknown,17,127000,13-11-2027,0
+Employed,18-24,Bachelor's,Finance,Mumbai,High,7,77200,14-11-2027,0
+Unknown,25-34,Bachelor's,Finance,Urban,Unknown,21,106900,15-11-2027,0
+Unemployed,45-54,High School,Retail,Unknown,Moderate,0,15800,16-11-2027,1
+Unemployed,35-44,Diploma,Retail,Bangalore,High,0,122700,17-11-2027,1
+Employed,35-44,Ph.D,Technology,Urban,Unknown,21,18100,18-11-2027,0
+Employed,55+,Bachelor's,Technology,Urban,High,20,75100,19-11-2027,0
+Unemployed,55+,Ph.D,Retail,Hyderabad,Medium,27,83600,20-11-2027,0
+Employed,55+,High School,Health,Urban,Low,0,77200,21-11-2027,1
+Unemployed,18-24,Master's,Health,Mumbai,Medium,0,120600,22-11-2027,1
+Unemployed,35-44,Bachelor's,Health,Rural,Unknown,8,40700,23-11-2027,0
+Employed,25-34,Bachelor's,Education,Unknown,Moderate,0,16300,24-11-2027,1
+Unemployed,18-24,Bachelor's,Finance,Mumbai,Moderate,29,146300,25-11-2027,0
+Unemployed,18-24,Ph.D,Finance,Urban,Low,10,7200,26-11-2027,0
+Unknown,45-54,High School,Retail,Rural,Moderate,0,28900,27-11-2027,0
+Unemployed,25-34,High School,Education,Suburban,Medium,0,37100,28-11-2027,1
+Employed,45-54,High School,Retail,Unknown,Low,0,77200,29-11-2027,1
+Unemployed,35-44,Bachelor's,Health,Urban,High,5,104200,30-11-2027,0
+Employed,45-54,Bachelor's,Health,Urban,High,0,35500,12-01-2027,1
+Unemployed,45-54,High School,Technology,Hyderabad,High,25,77200,12-02-2027,0
+Unemployed,45-54,Master's,Health,Urban,High,0,39500,12-03-2027,1
+Unemployed,18-24,Ph.D,Finance,Suburban,High,0,104500,12-04-2027,1
+Employed,55+,Diploma,Finance,Urban,High,0,148900,12-05-2027,1
+Employed,18-24,Ph.D,Health,Delhi,Unknown,8,83200,12-06-2027,0
+Employed,25-34,Master's,Technology,Unknown,Low,0,20000,12-07-2027,1
+Employed,18-24,High School,Finance,Urban,High,0,124500,12-08-2027,1
+Employed,18-24,Bachelor's,Finance,Mumbai,Low,0,124600,12-09-2027,1
+Unemployed,18-24,Master's,Health,Urban,High,9,77200,12-10-2027,0
+Employed,18-24,High School,Health,Bangalore,Low,0,77200,12-11-2027,1
+Unemployed,18-24,Diploma,Retail,Urban,Moderate,5,77200,12-12-2027,0
+Unemployed,45-54,High School,Finance,Urban,Low,16,77300,13-12-2027,0
+Unemployed,45-54,Bachelor's,Technology,Bangalore,Moderate,0,45300,14-12-2027,1
+Employed,18-24,Bachelor's,Health,Suburban,Medium,20,77200,15-12-2027,0
+Employed,18-24,High School,Technology,Unknown,High,0,38600,16-12-2027,1
+Employed,35-44,High School,Unknown,Mumbai,High,0,127700,17-12-2027,1
+Unemployed,55+,High School,Finance,Suburban,Unknown,28,43800,18-12-2027,0
+Employed,25-34,Master's,Retail,Bangalore,High,30,97500,19-12-2027,0
+Employed,25-34,Ph.D,Retail,Unknown,Moderate,0,90800,20-12-2027,1
+Employed,18-24,Ph.D,Retail,Rural,Low,0,76000,21-12-2027,1
+Employed,18-24,Master's,Health,Suburban,High,0,77200,22-12-2027,1
+Unemployed,25-34,High School,Unknown,Rural,Low,17,10300,23-12-2027,0
+Employed,18-24,Bachelor's,Technology,Unknown,Moderate,0,77200,24-12-2027,1
+Employed,55+,Bachelor's,Unknown,Bangalore,Moderate,0,52500,25-12-2027,1
+Employed,18-24,Bachelor's,Technology,Bangalore,Unknown,22,145500,26-12-2027,0
+Employed,25-34,Bachelor's,Technology,Unknown,Unknown,0,39200,27-12-2027,1
+Unemployed,45-54,High School,Education,Urban,Moderate,0,124400,28-12-2027,1
+Unemployed,25-34,Bachelor's,Technology,Hyderabad,Low,10,77200,29-12-2027,0
+Unemployed,18-24,Bachelor's,Finance,Unknown,Moderate,13,13000,30-12-2027,0
+Employed,18-24,Ph.D,Health,Suburban,Medium,0,97900,31-12-2027,1
+Unemployed,55+,Ph.D,Technology,Mumbai,Medium,0,77200,01-01-2028,1
+Unemployed,35-44,Master's,Health,Urban,High,0,77200,01-02-2028,1
+Unknown,55+,Ph.D,Finance,Delhi,High,0,17100,01-03-2028,1
+Employed,45-54,Bachelor's,Education,Bangalore,High,3,133900,01-04-2028,0
+Unemployed,18-24,Master's,Unknown,Delhi,Moderate,0,96500,01-05-2028,1
+Unemployed,18-24,High School,Technology,Delhi,High,15,64500,01-06-2028,0
+Employed,45-54,Bachelor's,Retail,Mumbai,High,3,58500,01-07-2028,0
+Unemployed,45-54,Bachelor's,Retail,Bangalore,High,3,34200,01-08-2028,0
+Employed,25-34,Master's,Education,Suburban,Moderate,10,10700,01-09-2028,0
+Unemployed,55+,Ph.D,Finance,Hyderabad,Moderate,0,46600,01-10-2028,0
+Unemployed,35-44,High School,Technology,Hyderabad,Unknown,0,119200,01-11-2028,1
+Employed,25-34,Ph.D,Finance,Unknown,Medium,0,123900,01-12-2028,1
+Unemployed,18-24,High School,Retail,Hyderabad,Low,0,10900,13-01-2028,1
+Employed,18-24,High School,Retail,Urban,Low,13,67800,14-01-2028,0
+Unemployed,25-34,Master's,Unknown,Mumbai,High,0,77200,15-01-2028,1
+Unknown,18-24,Master's,Unknown,Mumbai,High,0,135400,16-01-2028,1
+Employed,18-24,Master's,Retail,Unknown,High,0,65400,17-01-2028,1
+Unemployed,35-44,Bachelor's,Technology,Unknown,High,10,75600,18-01-2028,0
+Employed,25-34,High School,Education,Suburban,Medium,0,77200,19-01-2028,1
+Unknown,45-54,Master's,Technology,Bangalore,High,20,77200,20-01-2028,0
+Unemployed,35-44,Ph.D,Education,Suburban,Moderate,0,72800,21-01-2028,1
+Employed,18-24,Ph.D,Health,Urban,Low,1,54000,22-01-2028,0
+Employed,18-24,Ph.D,Education,Mumbai,High,22,68700,23-01-2028,0
+Unemployed,25-34,Master's,Finance,Delhi,Unknown,17,77200,24-01-2028,0
+Unemployed,25-34,Master's,Health,Hyderabad,High,25,140800,25-01-2028,0
+Unemployed,18-24,Ph.D,Retail,Suburban,Low,0,113400,26-01-2028,1
+Employed,35-44,Diploma,Technology,Unknown,Unknown,0,54400,27-01-2028,1
+Unemployed,18-24,Diploma,Unknown,Delhi,High,0,77200,28-01-2028,1
+Employed,35-44,Bachelor's,Health,Rural,Medium,0,54000,29-01-2028,1
+Unknown,25-34,Diploma,Health,Urban,Moderate,0,58000,30-01-2028,1
+Employed,55+,Ph.D,Technology,Suburban,Moderate,0,77200,31-01-2028,1
+Unemployed,45-54,Bachelor's,Health,Suburban,High,25,87300,02-01-2028,0
+Employed,35-44,Ph.D,Health,Hyderabad,Low,21,77200,02-02-2028,0
+Unemployed,35-44,Diploma,Finance,Urban,Moderate,0,77200,02-03-2028,1
+Unemployed,35-44,High School,Technology,Rural,Low,9,64600,02-04-2028,0
+Employed,55+,Diploma,Retail,Urban,Medium,27,77200,02-05-2028,0
+Employed,35-44,Master's,Finance,Bangalore,High,0,148400,02-06-2028,1
+Unemployed,18-24,Bachelor's,Technology,Bangalore,High,0,77200,02-07-2028,1
+Employed,25-34,Ph.D,Finance,Mumbai,Low,19,91700,02-08-2028,0
+Unknown,25-34,Ph.D,Health,Suburban,Low,13,77200,02-09-2028,0
+Unemployed,35-44,Master's,Health,Urban,Low,24,77200,02-10-2028,0
+Employed,45-54,Master's,Health,Rural,Low,0,115200,02-11-2028,1
+Unemployed,18-24,Master's,Health,Rural,Medium,0,38500,02-12-2028,1
+Unemployed,18-24,Bachelor's,Retail,Urban,High,24,104600,13-02-2028,0
+Unknown,55+,High School,Health,Mumbai,Low,16,90500,14-02-2028,0
+Employed,18-24,Ph.D,Health,Hyderabad,Unknown,0,77400,15-02-2028,1
+Unemployed,18-24,Bachelor's,Retail,Mumbai,High,0,33800,16-02-2028,1
+Unemployed,18-24,Ph.D,Education,Unknown,Medium,2,42700,17-02-2028,0
+Unknown,18-24,Bachelor's,Technology,Bangalore,Low,3,141800,18-02-2028,0
+Employed,45-54,Bachelor's,Education,Hyderabad,High,8,50900,19-02-2028,0
+Employed,18-24,Bachelor's,Technology,Rural,Moderate,0,89900,20-02-2028,1
+Employed,45-54,High School,Health,Mumbai,Unknown,0,77200,21-02-2028,1
+Employed,45-54,Ph.D,Health,Suburban,High,0,17800,22-02-2028,1
+Unknown,18-24,Bachelor's,Unknown,Bangalore,Moderate,0,22700,23-02-2028,1
+Unknown,18-24,Bachelor's,Technology,Suburban,Unknown,0,46700,24-02-2028,1
+Unemployed,25-34,Ph.D,Retail,Unknown,Unknown,16,50900,25-02-2028,0
+Unemployed,25-34,Master's,Health,Delhi,Medium,10,77200,26-02-2028,0
+Unemployed,35-44,High School,Retail,Suburban,Low,2,145300,27-02-2028,0
+Employed,18-24,Master's,Technology,Rural,Low,0,63500,28-02-2028,1
+Employed,18-24,Diploma,Finance,Suburban,Low,0,16100,29-02-2028,1
+Unemployed,35-44,Ph.D,Retail,Suburban,Moderate,0,105600,03-01-2028,1
+Employed,35-44,Master's,Retail,Bangalore,Unknown,0,77200,03-02-2028,1
+Employed,55+,Diploma,Technology,Bangalore,High,8,51100,03-03-2028,0
+Employed,45-54,Bachelor's,Retail,Rural,Unknown,0,6400,03-04-2028,1
+Employed,18-24,Ph.D,Finance,Urban,Low,24,77200,03-05-2028,0
+Unemployed,55+,High School,Health,Rural,High,0,7600,03-06-2028,1
+Unemployed,55+,Master's,Education,Suburban,Moderate,0,122800,03-07-2028,1
+Unemployed,18-24,Ph.D,Finance,Rural,Moderate,8,61500,03-08-2028,0
+Unemployed,55+,High School,Health,Delhi,Unknown,3,77200,03-09-2028,0
+Employed,35-44,Diploma,Retail,Bangalore,High,2,56700,03-10-2028,0
+Unknown,25-34,High School,Unknown,Urban,Unknown,0,42400,03-11-2028,1
+Unknown,55+,Bachelor's,Retail,Unknown,High,0,69700,03-12-2028,1
+Unemployed,18-24,Bachelor's,Retail,Urban,Moderate,1,149600,13-03-2028,0
+Unemployed,35-44,Master's,Retail,Urban,Unknown,22,49600,14-03-2028,0
+Unemployed,55+,Master's,Retail,Bangalore,Low,0,77200,15-03-2028,1
+Unemployed,25-34,Bachelor's,Finance,Delhi,Medium,7,24100,16-03-2028,0
+Unemployed,25-34,Ph.D,Technology,Mumbai,High,0,77200,17-03-2028,1
+Employed,35-44,Master's,Finance,Bangalore,High,0,32900,18-03-2028,1
+Unemployed,25-34,Diploma,Retail,Rural,High,0,114500,19-03-2028,1
+Employed,25-34,Ph.D,Finance,Urban,High,28,124800,20-03-2028,0
+Unemployed,18-24,Ph.D,Education,Urban,Medium,14,77200,21-03-2028,0
+Unknown,18-24,Bachelor's,Technology,Mumbai,Low,0,77200,22-03-2028,1
+Employed,45-54,Master's,Retail,Urban,Low,27,77200,23-03-2028,0
+Employed,18-24,Bachelor's,Health,Urban,Medium,1,77200,24-03-2028,0
+Employed,18-24,Bachelor's,Education,Bangalore,Low,0,25900,25-03-2028,1
+Unknown,35-44,Master's,Retail,Unknown,Medium,0,32600,26-03-2028,1
+Unknown,18-24,High School,Technology,Rural,Medium,0,98400,27-03-2028,1
+Employed,25-34,Bachelor's,Unknown,Mumbai,High,20,102300,28-03-2028,0
+Unemployed,18-24,Bachelor's,Health,Unknown,Low,0,96200,29-03-2028,1
+Employed,25-34,Ph.D,Technology,Mumbai,Low,7,77200,30-03-2028,0
+Unknown,18-24,Diploma,Retail,Suburban,Low,26,71700,31-03-2028,0
+Employed,35-44,High School,Retail,Unknown,High,20,146600,04-01-2028,0
+Unemployed,18-24,High School,Unknown,Urban,Low,0,53400,04-02-2028,1
+Unknown,35-44,Bachelor's,Technology,Hyderabad,Low,27,77200,04-03-2028,0
+Unemployed,18-24,Bachelor's,Finance,Hyderabad,High,18,133500,04-04-2028,0
+Employed,45-54,Bachelor's,Retail,Bangalore,Low,0,78200,04-05-2028,1
+Unemployed,18-24,Diploma,Retail,Urban,Low,0,48400,04-06-2028,1
+Employed,18-24,Bachelor's,Retail,Mumbai,Low,21,15000,04-07-2028,0
+Unknown,18-24,Bachelor's,Retail,Bangalore,Unknown,16,77400,04-08-2028,0
+Unemployed,25-34,Master's,Retail,Urban,Low,0,147300,04-09-2028,1
+Unknown,55+,Bachelor's,Finance,Delhi,Unknown,7,14300,04-10-2028,0
+Unemployed,18-24,Ph.D,Health,Urban,Low,0,63800,04-11-2028,1
+Employed,18-24,Ph.D,Technology,Urban,Low,0,88000,04-12-2028,1
+Unemployed,18-24,Ph.D,Technology,Suburban,Low,0,70700,13-04-2028,1
+Employed,18-24,Ph.D,Finance,Urban,Low,2,77200,14-04-2028,0
+Employed,25-34,Bachelor's,Unknown,Hyderabad,Unknown,0,77200,15-04-2028,1
+Unemployed,45-54,Bachelor's,Technology,Urban,High,5,77200,16-04-2028,0
+Unknown,18-24,Bachelor's,Health,Urban,Medium,26,77200,17-04-2028,0
+Employed,18-24,Bachelor's,Technology,Unknown,Low,28,77200,18-04-2028,0
+Unemployed,25-34,Ph.D,Health,Urban,High,24,26900,19-04-2028,0
+Employed,18-24,Ph.D,Retail,Delhi,Unknown,1,59700,20-04-2028,0
+Unemployed,35-44,Ph.D,Technology,Delhi,Unknown,9,24900,21-04-2028,0
+Unknown,25-34,Bachelor's,Retail,Urban,High,16,50200,22-04-2028,0
+Unemployed,18-24,Ph.D,Technology,Urban,Low,0,28100,23-04-2028,1
+Employed,18-24,Master's,Technology,Bangalore,Moderate,0,35900,24-04-2028,1
+Unemployed,25-34,Diploma,Finance,Urban,Moderate,29,45100,25-04-2028,0
+Employed,55+,High School,Health,Unknown,High,0,77200,26-04-2028,1
+Unknown,18-24,Master's,Retail,Mumbai,Low,0,63700,27-04-2028,0
+Employed,55+,Master's,Finance,Bangalore,Moderate,3,127700,28-04-2028,0
+Unemployed,18-24,Master's,Education,Urban,Unknown,0,55100,29-04-2028,1
+Unemployed,25-34,Bachelor's,Unknown,Urban,Unknown,0,120000,30-04-2028,1
+Unknown,25-34,Ph.D,Health,Rural,High,15,77200,05-01-2028,0
+Unemployed,18-24,Ph.D,Finance,Urban,High,20,34900,05-02-2028,0
+Unknown,18-24,Master's,Retail,Delhi,Unknown,0,17300,05-03-2028,1
+Unemployed,18-24,Ph.D,Health,Delhi,Unknown,0,90700,05-04-2028,1
+Employed,25-34,Bachelor's,Finance,Mumbai,High,0,131900,05-05-2028,1
+Unemployed,55+,Bachelor's,Retail,Urban,Low,5,74400,05-06-2028,0
+Employed,25-34,Ph.D,Education,Urban,Moderate,23,105600,05-07-2028,0
+Employed,25-34,Master's,Retail,Urban,Unknown,0,129100,05-08-2028,1
+Employed,55+,High School,Health,Unknown,Medium,0,110400,05-09-2028,1
+Employed,55+,Ph.D,Finance,Suburban,Low,22,82800,05-10-2028,0
+Employed,35-44,High School,Technology,Suburban,Moderate,1,26000,05-11-2028,0
+Unemployed,18-24,High School,Health,Bangalore,High,27,145000,05-12-2028,0
+Unemployed,35-44,High School,Health,Rural,Moderate,20,77200,13-05-2028,0
+Unemployed,18-24,Bachelor's,Health,Rural,Low,0,47400,14-05-2028,1
+Unemployed,45-54,Ph.D,Retail,Delhi,Low,21,43600,15-05-2028,0
+Unknown,18-24,Bachelor's,Technology,Delhi,Low,0,127400,16-05-2028,1
+Employed,45-54,Bachelor's,Unknown,Hyderabad,Unknown,0,13400,17-05-2028,1
+Unemployed,18-24,Ph.D,Finance,Unknown,Medium,14,94300,18-05-2028,0
+Unemployed,55+,Bachelor's,Education,Mumbai,Moderate,28,97000,19-05-2028,0
+Unemployed,25-34,High School,Unknown,Mumbai,High,13,62100,20-05-2028,0
+Employed,18-24,Bachelor's,Finance,Unknown,High,24,130100,21-05-2028,0
+Unemployed,18-24,Master's,Technology,Urban,Low,17,92500,22-05-2028,0
+Unemployed,18-24,Ph.D,Education,Delhi,Medium,0,140700,23-05-2028,1
+Employed,25-34,Master's,Health,Bangalore,High,0,52700,24-05-2028,1
+Employed,45-54,Ph.D,Finance,Delhi,High,10,74700,25-05-2028,0
+Employed,18-24,Master's,Education,Bangalore,Moderate,0,142800,26-05-2028,1
+Employed,35-44,Diploma,Retail,Unknown,Unknown,13,118100,27-05-2028,0
+Unemployed,25-34,Master's,Unknown,Suburban,High,26,121500,28-05-2028,0
+Unemployed,18-24,Bachelor's,Technology,Suburban,High,28,27700,29-05-2028,0
+Employed,18-24,High School,Health,Bangalore,Moderate,0,126600,30-05-2028,1
+Employed,35-44,Master's,Retail,Rural,Moderate,7,25500,31-05-2028,0
+Employed,45-54,Ph.D,Retail,Suburban,High,18,143000,06-01-2028,0
+Employed,18-24,Ph.D,Finance,Bangalore,Moderate,16,106600,06-02-2028,0
+Unknown,18-24,Bachelor's,Health,Unknown,High,14,84900,06-03-2028,0
+Unknown,18-24,High School,Health,Mumbai,Low,21,77200,06-04-2028,0
+Unemployed,18-24,High School,Finance,Hyderabad,High,27,51100,06-05-2028,0
+Unknown,18-24,Bachelor's,Retail,Bangalore,High,11,86200,06-06-2028,0
+Employed,18-24,Ph.D,Health,Urban,Moderate,0,133400,06-07-2028,1
+Unknown,18-24,Bachelor's,Retail,Urban,Low,0,132700,06-08-2028,1
+Employed,18-24,Bachelor's,Unknown,Urban,Low,0,26600,06-09-2028,1
+Employed,25-34,Bachelor's,Finance,Suburban,Unknown,0,100100,06-10-2028,1
+Employed,25-34,Ph.D,Health,Mumbai,Medium,26,49200,06-11-2028,0
+Unknown,55+,Diploma,Retail,Hyderabad,Moderate,0,146000,06-12-2028,1
+Unemployed,18-24,Ph.D,Health,Rural,Moderate,19,146200,13-06-2028,0
+Employed,18-24,Master's,Finance,Bangalore,Low,0,51200,14-06-2028,1
+Employed,18-24,Ph.D,Retail,Unknown,Low,0,15400,15-06-2028,1
+Unknown,25-34,Bachelor's,Retail,Delhi,Low,12,14900,16-06-2028,0
+Unemployed,55+,Bachelor's,Education,Urban,Low,0,9000,17-06-2028,1
+Employed,25-34,Ph.D,Finance,Hyderabad,Low,0,113000,18-06-2028,1
+Employed,25-34,Ph.D,Technology,Unknown,Unknown,22,102200,19-06-2028,0
+Unknown,35-44,Master's,Education,Unknown,Low,0,31600,20-06-2028,1
+Employed,25-34,High School,Retail,Mumbai,High,22,92500,21-06-2028,0
+Unemployed,25-34,High School,Unknown,Unknown,Moderate,0,43300,22-06-2028,1
